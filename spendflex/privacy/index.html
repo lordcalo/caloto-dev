@@ -91,11 +91,11 @@
           <li>Recurring entries, savings goals and related history</li>
           <li>Language, theme, privacy, notification and other app preferences</li>
           <li id="widget-data">Widget data. If you add a SpendFlex widget, a plaintext copy of the figures it shows is kept in the iOS App Group or in Android widget storage. On iOS it is part of device backups. A setting lets you hide amounts on the widget.</li>
-          <li id="ocr-on-device">Receipt scanning. Receipts are read on your device: with Apple Vision on iPhone and Google ML Kit on Android. The developer never receives receipt images or the text read from them. Reading happens on your device. If you turn on the Caja fuerte (iPhone), receipt photos are stored, encrypted, in your own iCloud Drive, under your control.</li>
+          <li id="ocr-on-device">Receipt scanning. Receipts are read on your device: with Apple Vision on iPhone and Google ML Kit on Android. The developer never receives receipt images or the text read from them. Reading happens on your device. If you turn on the Vault (iPhone), receipt photos are stored, encrypted, in your own iCloud Drive, under your control.</li>
           <li>The capture inbox and phrase entry (typing "coffee 3.50") work on your device.</li>
           <li>Notifications are local. SpendFlex has no push server and sends no notification from the internet.</li>
           <li>Device backups now include the app's data (iOS). Android Auto Backup excludes receipt photos and the local backup copy.</li>
-          <li>A random install identifier is kept on your device. The developer does not receive it. If you turn on the Caja fuerte (iPhone), it is also written, unencrypted, as metadata (a device identifier) in your own iCloud Drive folder, under your control, so the app can tell which phone made a copy.</li>
+          <li>A random install identifier is kept on your device. The developer does not receive it. If you turn on the Vault (iPhone), it is also written, unencrypted, as metadata (a device identifier) in your own iCloud Drive folder, under your control, so the app can tell which phone made a copy.</li>
         </ul>
         <p>
           SpendFlex does not require a SpendFlex account, does not connect to
@@ -118,22 +118,12 @@
           developer-run cloud service.
         </p>
         <p id="vault">
-          The Caja fuerte (Premium) is an optional, automatic backup of your
+          The Vault (Premium) is an optional, automatic backup of your
           data, encrypted on your phone before it leaves, to your own cloud:
           your iCloud Drive (a visible folder named SpendFlex) on iPhone. The
           key comes from a recovery code that only you hold. We cannot read
           your files and we cannot recover a lost code. Restoring from a backup
           file is free.
-        </p>
-        <p id="limited-use">
-          SpendFlex's use and transfer to any other app of information received
-          from Google APIs will adhere to the
-          <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
-          including the Limited Use requirements. SpendFlex uses Google user
-          data only to provide the optional Caja fuerte backup the user turns
-          on, does not transfer it to anyone, does not use it for advertising,
-          and no human reads it. The files are end-to-end encrypted and the
-          developer has no access to them.
         </p>
 
         <h2>3. Currency conversion</h2>
@@ -217,7 +207,7 @@
           <li>A destination you choose for an export or backup</li>
           <li>Your email provider when you choose to send support or feedback</li>
           <li>Google: ML Kit diagnostics on Android</li>
-          <li>Apple: iCloud Drive, when you turn the Caja fuerte on</li>
+          <li>Apple: iCloud Drive, when you turn the Vault on</li>
         </ul>
 
         <h2>8. Data retention</h2>
@@ -227,7 +217,7 @@
           you saved them until you delete them there.
         </p>
         <p id="vault-retention">
-          Caja fuerte files stay in your iCloud Drive until you delete them,
+          Vault files stay in your iCloud Drive until you delete them,
           either in the app or in iCloud Drive.
         </p>
         <p>
@@ -242,7 +232,7 @@
           <li>Delete entries, accounts and other data inside the app</li>
           <li>Export or back up your data to a location you control</li>
           <li>Change app settings inside the app</li>
-          <li>Turn the Caja fuerte off, change notification settings, and hide amounts on the lock screen and widgets</li>
+          <li>Turn the Vault off, change notification settings, and hide amounts on the lock screen and widgets</li>
           <li>Uninstall the app to remove locally stored app data from your device</li>
           <li>Contact us about data you deliberately sent by email</li>
         </ul>
