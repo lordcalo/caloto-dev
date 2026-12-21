@@ -3,521 +3,199 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script>document.documentElement.classList.add("js");</script>
-    <title>SpendFlex — Private Budget &amp; Expense Tracker</title>
-    <meta
-      name="description"
-      content="SpendFlex is a private, offline-first expense tracker and budget planner for iOS and Android. Budgets, savings goals, insights and reports — no bank login, no account."
-    />
+    <title>SpendFlex — Private budget &amp; expense tracker</title>
+    <meta name="description" content="A private expense tracker and budget planner for iPhone and Android. No account, no bank connection, no ads. Free to use, or €25 once for Premium." />
     <link rel="canonical" href="https://caloto.dev/spendflex/" />
     <meta name="theme-color" content="#021B17" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="SpendFlex" />
-    <meta property="og:title" content="SpendFlex — Control your money. Your way." />
-    <meta
-      property="og:description"
-      content="A private, offline-first expense tracker and budget planner. Budgets, goals, insights and reports — no bank login, no account, and your data stays on your device."
-    />
-    <meta property="og:image" content="https://caloto.dev/assets/spendflex/promo/promotional1.jpg" />
-    <meta property="og:image:width" content="1672" />
-    <meta property="og:image:height" content="941" />
-    <meta
-      property="og:image:alt"
-      content="SpendFlex — manual money tracking, private by design. App screens on a deep green and gold background."
-    />
-    <meta property="og:url" content="https://caloto.dev/spendflex/" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta property="og:locale" content="en_US" />
-    <meta name="twitter:title" content="SpendFlex — Control your money. Your way." />
-    <meta name="twitter:description" content="A private, offline-first expense tracker and budget planner. Budgets, goals, insights and reports — no bank login, no account, and your data stays on your device." />
-    <meta name="twitter:image" content="https://caloto.dev/assets/spendflex/promo/promotional1.jpg" />
+    <meta property="og:title" content="SpendFlex — Your money is nobody’s business but yours." />
+    <meta property="og:description" content="A private expense tracker and budget planner for iPhone and Android. No account, no bank connection, no ads. Free to use, or €25 once for Premium." />
+    <meta property="og:url" content="https://caloto.dev/spendflex/" />
+    <meta property="og:image" content="https://caloto.dev/assets/spendflex/v3/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="SpendFlex: your money is nobody’s business but yours." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SpendFlex — Your money is nobody’s business but yours." />
+    <meta name="twitter:description" content="A private expense tracker and budget planner for iPhone and Android. No account, no bank connection, no ads. Free to use, or €25 once for Premium." />
+    <meta name="twitter:image" content="https://caloto.dev/assets/spendflex/v3/og.jpg" />
     <link rel="icon" href="/assets/spendflex/icon-192.png" />
     <link rel="apple-touch-icon" href="/assets/spendflex/icon-192.png" />
-    <link
-      rel="preload"
-      href="/assets/spendflex/fonts/playfair.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="/assets/spendflex/fonts/playfair-italic.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
+    <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/spendflex/landing.css" />
+    <link rel="preload" href="/assets/spendflex/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="/spendflex/landing.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-head">
-      <div class="shell site-head__row">
-        <a class="brand" href="/spendflex/" aria-label="SpendFlex home">
-          <img src="/assets/spendflex/icon-192.png" alt="" width="192" height="192" />
-          <span class="wordmark">Spend<b>Flex</b></span>
-        </a>
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#features">Features</a>
-          <a href="#screens">Screens</a>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="deep">
+      <header class="top wrap">
+        <a class="brand" href="/spendflex/" aria-label="SpendFlex home"><img src="/assets/spendflex/v3/mark.webp" alt="" width="42" height="42" />SpendFlex</a>
+        <nav aria-label="Primary">
           <a href="#privacy">Privacy</a>
-          <a href="#membership">Membership</a>
+          <a href="#inside">Inside the app</a>
+          <a href="#price">Price</a>
           <a href="/spendflex/support/">Support</a>
         </nav>
-        <a class="head-cta" href="#download">Get the app</a>
+        <a class="btn btn--small" href="#download">Get the app</a>
+      </header>
+
+      <main id="main">
+        <section class="hero wrap">
+          <div class="hero__copy">
+            <h1>Your money is nobody’s business but yours.</h1>
+            <p>SpendFlex is a private expense tracker and budget planner. No account, no bank connection, no ads. You write down what you spend, and it shows you where you stand.</p>
+            <div class="stores">
+              <a class="badge" href="https://apps.apple.com/app/id6771418134" aria-label="Download SpendFlex on the App Store"><svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>Download on the</small>App Store</span></a>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=dev.caloto.spendflex" aria-label="Get SpendFlex on Google Play"><svg viewBox="0 0 512 512" aria-hidden="true" fill="currentColor"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg><span><small>Get it on</small>Google Play</span></a>
+            </div>
+          </div>
+
+          <div class="demo" id="demo">
+            <div class="demo__top">
+              <div><span>Left this month</span><strong id="left">$2,242.64</strong></div>
+              <p id="spent">$357.36 of $2,600.00</p>
+              <div class="bar"><i id="bar" style="width:13.7%"></i></div>
+            </div>
+            <div class="demo__mid">
+              <div class="donut">
+                <svg viewBox="0 0 200 200" id="donut" role="img" aria-label="Spending by category"></svg>
+                <p><strong id="total">$357.36</strong><span>this month</span></p>
+              </div>
+              <ul id="cats" class="cats"></ul>
+            </div>
+            <form id="entry" class="entry">
+              <label for="phrase">Type an expense like a message</label>
+              <div><input id="phrase" name="phrase" autocomplete="off" maxlength="60" placeholder="coffee 3.50 yesterday" enterkeyhint="done" /><button type="submit">Save</button></div>
+              <p id="said" aria-live="polite">Try it: <button type="button" data-try="coffee 3.50 yesterday">coffee 3.50 yesterday</button> <button type="button" data-try="cinema 24">cinema 24</button> <button type="button" data-try="taxi 18.20">taxi 18.20</button></p>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <section class="privacy wrap" id="privacy">
+      <div class="privacy__head">
+        <h2>Here is what leaves your phone.</h2>
+        <p>This usually sits deep in a policy. We put it on the front page because the list is short. SpendFlex has no server, so there is nowhere for us to keep your spending.</p>
       </div>
-    </header>
+      <dl class="where">
+        <div><dt>Your expenses, income and budgets</dt><dd><b>Stay on your phone</b>The only copies are ones you control: a file you export, your phone’s own backup, or the Vault below.</dd></div>
+        <div><dt>Receipt photos</dt><dd><b>Read on your phone</b>With Apple Vision on iPhone and Google ML Kit on Android. ML Kit sends Google diagnostics, never your images or text.</dd></div>
+        <div><dt>Currency conversion</dt><dd><b>Sends currency codes only</b>We look up a rate, not what you bought.</dd></div>
+        <div><dt>Buying Premium</dt><dd><b>Sends the purchase only</b>It goes through Apple or Google, and RevenueCat. None of them receive your expenses.</dd></div>
+        <div><dt>The Vault, if you turn it on</dt><dd><b>Goes to your own iCloud Drive</b>An encrypted copy, opened with a recovery code only you hold. iPhone only, with Premium.</dd></div>
+        <div><dt>Writing to support</dt><dd><b>Sends the email you write</b>It opens in your own mail app, and you decide what goes in it.</dd></div>
+      </dl>
+      <p class="privacy__more"><a href="/spendflex/privacy/">Read the full privacy policy</a></p>
+    </section>
 
-    <main id="main">
-      <!-- ================================ Hero ================================ -->
-      <section class="hero" aria-label="Introduction">
-        <svg class="hero__rays" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
-          <g stroke="currentColor" stroke-width="1">
-            <path d="M-60 960 L560 -80" opacity="0.10" />
-            <path d="M-140 960 L640 -160" opacity="0.06" />
-            <path d="M60 980 L700 -60" opacity="0.05" />
-            <path d="M1500 720 L820 -140" opacity="0.09" />
-            <path d="M1560 840 L900 -180" opacity="0.05" />
-          </g>
-        </svg>
-        <div class="hero__dots" aria-hidden="true"></div>
-
-        <div class="shell hero__grid">
-          <div class="hero__copy reveal">
-            <p class="kicker">Private by design</p>
-            <h1>Control your money. <em>Your way.</em></h1>
-            <p class="hero__lead">
-              SpendFlex is a private, offline-first expense tracker and budget
-              planner. Budgets, savings goals, insights and reports — while your
-              financial data never leaves your device.
-            </p>
-
-            <div class="stores" aria-label="Download SpendFlex">
-              <a
-                class="badge"
-                href="https://apps.apple.com/app/id6771418134"
-                aria-label="Download SpendFlex on the App Store"
-              >
-                <svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor">
-                  <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
-                </svg>
-                <span><small>Download on the</small><strong>App Store</strong></span>
-              </a>
-              <a
-                class="badge"
-                href="https://play.google.com/store/apps/details?id=dev.caloto.spendflex"
-                aria-label="Get SpendFlex on Google Play"
-              >
-                <svg viewBox="0 0 512 512" aria-hidden="true" fill="currentColor">
-                  <path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z" />
-                </svg>
-                <span><small>Get it on</small><strong>Google Play</strong></span>
-              </a>
-            </div>
-
-            <p class="trust">
-              <span>No bank login</span>
-              <span>Offline-first</span>
-              <span>EN · ES · PT</span>
-            </p>
-          </div>
-
-          <div class="hero__visual reveal" data-d="1" aria-label="SpendFlex app screens">
-            <div class="devices">
-              <div class="phone device--side">
-                <img
-                  src="/assets/spendflex/app/goals.jpg"
-                  alt="Savings goals screen with progress toward a beach trip, investments and a completed vacation goal"
-                  width="640"
-                  height="1390"
-                />
-              </div>
-              <div class="phone device--main">
-                <img
-                  src="/assets/spendflex/app/home.jpg"
-                  alt="SpendFlex home screen for June 2026: spending donut of $2,266.45, category breakdown and budget bars"
-                  width="640"
-                  height="1390"
-                  fetchpriority="high"
-                />
-              </div>
-              <div class="phone device--side">
-                <img
-                  src="/assets/spendflex/app/stats.jpg"
-                  alt="Stats screen with month-over-month comparison, six-month trend line and a spending heatmap"
-                  width="640"
-                  height="1390"
-                />
-              </div>
-            </div>
+    <section class="inside" id="inside">
+      <div class="wrap inside__grid">
+        <div class="inside__list">
+          <h2>Quick to fill in. Clear when you look.</h2>
+          <article class="feat" data-shot="0">
+            <h3>Log it before you forget it</h3>
+            <p>Type a phrase, tap a shortcut on the app icon, or use the big plus button. SpendFlex learns your usual categories, so most entries take one line.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/quickadd.webp" alt="Quick add reading “coffee 3.50 yesterday” as a $3.50 Food expense dated Wednesday" width="720" height="1565" loading="lazy" /></div>
+          </article>
+          <article class="feat" data-shot="1">
+            <h3>Budgets that follow your payday</h3>
+            <p>Monthly, weekly, every two weeks or twice a month. Bonus months and pay that never lands on the 1st are fine too.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/cycle.webp" alt="Budget cycle settings: monthly, twice a month, weekly or every two weeks" width="720" height="1565" loading="lazy" /></div>
+          </article>
+          <article class="feat" data-shot="2">
+            <h3>Installments and 76 currencies</h3>
+            <p>Buy a laptop in twelve parts and each one appears on its date. Pay in euros on holiday and still see the total in your own currency.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/transactions.webp" alt="Transactions list with a cinema ticket paid in euros and a laptop marked installment 3 of 12" width="720" height="1565" loading="lazy" /></div>
+          </article>
+          <article class="feat" data-shot="3">
+            <h3>Scan the receipt <i>Premium</i></h3>
+            <p>Point the camera and the total, date and shop fill themselves in. The photo can go into your PDF report later.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/scan.webp" alt="New expense filled from a scanned receipt: $19.47 at Corner Market" width="720" height="1565" loading="lazy" /></div>
+          </article>
+          <article class="feat" data-shot="4">
+            <h3>Notice the drift early <i>Premium</i></h3>
+            <p>Insights compare this month with your usual pace, flag subscriptions that went up, and tell you what is left per day.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/insights.webp" alt="Spending Insights: monthly health, a warning that Bills are running 68% above usual, and an under-budget streak" width="720" height="1565" loading="lazy" /></div>
+          </article>
+        </div>
+        <div class="inside__stage" aria-hidden="true">
+          <div class="phone" id="stage">
+            <img class="on" src="/assets/spendflex/v3/quickadd.webp" alt="" width="720" height="1565" loading="lazy" />
+            <img src="/assets/spendflex/v3/cycle.webp" alt="" width="720" height="1565" loading="lazy" />
+            <img src="/assets/spendflex/v3/transactions.webp" alt="" width="720" height="1565" loading="lazy" />
+            <img src="/assets/spendflex/v3/scan.webp" alt="" width="720" height="1565" loading="lazy" />
+            <img src="/assets/spendflex/v3/insights.webp" alt="" width="720" height="1565" loading="lazy" />
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ============================ Ledger strip ============================ -->
-      <section class="ledger" aria-label="SpendFlex in numbers">
-        <div class="shell ledger__grid">
-          <div class="ledger__item reveal">
-            <strong>76</strong>
-            <span>Currencies, live rates</span>
-          </div>
-          <div class="ledger__item reveal" data-d="1">
-            <strong>3</strong>
-            <span>Languages — EN&nbsp;·&nbsp;ES&nbsp;·&nbsp;PT</span>
-          </div>
-          <div class="ledger__item reveal" data-d="2">
-            <strong>0</strong>
-            <span>Bank logins, ever</span>
-          </div>
-          <div class="ledger__item reveal" data-d="3">
-            <strong>100%</strong>
-            <span>On-device storage</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============================== Features ============================== -->
-      <section class="features" id="features">
-        <div class="shell features__grid">
-          <div class="features__intro reveal">
-            <p class="kicker">The practice</p>
-            <h2>Kept like a <em>private ledger.</em></h2>
-            <p>
-              SpendFlex borrows its manners from private banking: deliberate
-              entries, quiet numbers, and a monthly picture you can actually
-              read. No feeds, no noise, no dashboard shouting at you.
-            </p>
-          </div>
-
-          <div class="features__list">
-            <article class="feature reveal">
-              <span class="feature__num" aria-hidden="true">01</span>
-              <div>
-                <h3>Logged in seconds</h3>
-                <p>
-                  Expense or income, category, payment method — recorded
-                  <b>in seconds</b>, in any of 76 currencies, even offline.
-                  Recurring charges post themselves.
-                </p>
-              </div>
-            </article>
-            <article class="feature reveal" data-d="1">
-              <span class="feature__num" aria-hidden="true">02</span>
-              <div>
-                <h3>Budgets that flex</h3>
-                <p>
-                  A monthly allowance with <b>category limits</b>, optional
-                  rollover and custom month cycles — plus a daily figure that
-                  tells you what is safe to spend today.
-                </p>
-              </div>
-            </article>
-            <article class="feature reveal" data-d="2">
-              <span class="feature__num" aria-hidden="true">03</span>
-              <div>
-                <h3>Insight without exposure</h3>
-                <p>
-                  Trends, heatmaps, detected subscriptions, upcoming charges and
-                  savings goals — computed <b>on your device</b>, shared with no
-                  one. When you need the detail: PDF, CSV and Excel reports.
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- =============================== Screens =============================== -->
-      <section class="screens" id="screens">
-        <div class="shell">
-          <div class="screens__head reveal">
-            <div>
-              <p class="kicker">Inside the app</p>
-              <h2>Quiet interiors, serious numbers.</h2>
-            </div>
-            <p class="screens__hint">Swipe &rarr;</p>
-          </div>
-
-          <div
-            class="gallery"
-            role="region"
-            aria-label="App screenshots"
-            tabindex="0"
-          >
-            <figure class="reveal">
-              <div class="phone">
-                <img
-                  src="/assets/spendflex/app/add.jpg"
-                  alt="Add expense screen with amount, category chips, date and receipt photo field"
-                  width="640"
-                  height="1390"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Entry, in seconds</figcaption>
-            </figure>
-            <figure class="reveal" data-d="1">
-              <div class="phone">
-                <img
-                  src="/assets/spendflex/app/transactions.jpg"
-                  alt="Transactions list with search, expense and income filters and daily totals"
-                  width="640"
-                  height="1390"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Every entry, searchable</figcaption>
-            </figure>
-            <figure class="reveal" data-d="2">
-              <div class="phone">
-                <img
-                  src="/assets/spendflex/app/budgets.jpg"
-                  alt="Budgets screen with monthly budget, category split, daily budget and alerts"
-                  width="640"
-                  height="1390"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Budgets &amp; daily allowance</figcaption>
-            </figure>
-            <figure class="reveal" data-d="3">
-              <div class="phone">
-                <img
-                  src="/assets/spendflex/app/subscriptions.jpg"
-                  alt="Detected subscriptions screen listing Netflix and Spotify with track or ignore actions"
-                  width="640"
-                  height="1390"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Subscriptions, detected</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============================== Manifesto ============================== -->
-      <section class="manifesto" id="privacy">
-        <div class="shell manifesto__grid">
-          <div class="reveal">
-            <p class="kicker">Our position on privacy</p>
-            <h2>Your data, only yours. <em>On your device, and nowhere else.</em></h2>
-            <p class="manifesto__body">
-              There is no account to create, no bank to connect, and no
-              SpendFlex server holding your records — they live on your device,
-              offline-first. When you want a backup, it is a file you own,
-              saved to storage you choose: your Files app, your iCloud Drive,
-              your Google Drive.
-            </p>
-            <ul class="proofs">
-              <li>
-                <div>
-                  <strong>On-device storage</strong>
-                  <span>Offline-first records. No server holds your ledger.</span>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <strong>Face ID / Touch ID lock</strong>
-                  <span>The app opens for you, and only you.</span>
-                </div>
-              </li>
-              <li>
-                <div>
-                  <strong>Private backup &amp; restore</strong>
-                  <span>Your history travels as your own file, nowhere else.</span>
-                </div>
-              </li>
+    <section class="price" id="price">
+      <div class="wrap">
+        <h2>Pay once. Keep it.</h2>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="plan__price">€0</p>
+            <p>Enough for everyday tracking, for as long as you like.</p>
+            <ul>
+              <li>50 expenses a month</li>
+              <li>A budget with flexible cycles</li>
+              <li>Debt payoff plan with your debt-free date</li>
+              <li>Shared expenses and savings challenges</li>
+              <li>3 recurring charges, 3 installment plans, 1 goal</li>
+              <li>App lock, and restoring from a backup file</li>
             </ul>
           </div>
-
-          <div class="manifesto__art reveal" data-d="1">
-            <figure>
-              <div class="phone">
-                <img
-                  src="/assets/spendflex/app/settings.jpg"
-                  alt="Settings screen showing currency, language, theme, Face ID lock, export, backup and the privacy note: your data, only yours"
-                  width="640"
-                  height="1258"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Settings — data &amp; privacy</figcaption>
-            </figure>
+          <div class="plan plan--gold">
+            <h3>Premium</h3>
+            <p class="plan__price">€25 <span>one time</span></p>
+            <p>Yours for good. Or €2.99 a month if you prefer to try it first.</p>
+            <ul>
+              <li>Unlimited expenses, goals and accounts</li>
+              <li>Home screen widgets</li>
+              <li>Receipt scanning and photos</li>
+              <li>Insights, daily budget and category limits</li>
+              <li>PDF, CSV and Excel reports</li>
+              <li>Automatic backups, and the Vault on iPhone</li>
+            </ul>
           </div>
         </div>
-      </section>
+        <p class="price__note">Prices in euros. The app shows the final price for your region.</p>
+      </div>
+    </section>
 
-      <!-- ============================= Membership ============================= -->
-      <section class="membership" id="membership">
-        <div class="shell">
-          <div class="membership__head reveal">
-            <p class="kicker">Membership</p>
-            <h2>Free to use. <em>€25 to own forever.</em></h2>
-            <p class="membership__sub">
-              The free ledger already covers everyday tracking — no trial, no
-              card, no ads. And Premium is not another subscription: pay once
-              and it is yours for life.
-            </p>
-          </div>
+    <section class="cta deep" id="download">
+      <div class="wrap">
+        <h2>Start with today’s coffee.</h2>
+        <div class="stores">
+              <a class="badge" href="https://apps.apple.com/app/id6771418134" aria-label="Download SpendFlex on the App Store"><svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>Download on the</small>App Store</span></a>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=dev.caloto.spendflex" aria-label="Get SpendFlex on Google Play"><svg viewBox="0 0 512 512" aria-hidden="true" fill="currentColor"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg><span><small>Get it on</small>Google Play</span></a>
+            </div>
+        <p>In English, Spanish, Portuguese and French.</p>
+      </div>
+    </section>
 
-          <div class="plans">
-            <article class="plan reveal">
-              <p class="plan__tier">The ledger — free forever</p>
-              <p class="plan__price">€0 <small>no card, no trial</small></p>
-              <ul class="plan__list">
-                <li>Fast expense &amp; income logging</li>
-                <li>Monthly budget &amp; daily allowance</li>
-                <li>Categories, charts &amp; month navigation</li>
-                <li>Savings goals &amp; recurring charges</li>
-                <li>50 entries a month — plenty to start</li>
-              </ul>
-              <a class="plan__cta" href="#download">Download free</a>
-            </article>
-
-            <article class="plan plan--premium reveal" data-d="1">
-              <p class="plan__tag">One-time payment</p>
-              <p class="plan__tier">Premium — everything unlocked</p>
-              <p class="plan__price">€25 <small>once — yours for life</small></p>
-              <p class="plan__alt">or €2.99/month, cancel anytime</p>
-              <ul class="plan__list">
-                <li>Unlimited entries</li>
-                <li>Custom categories &amp; income sources</li>
-                <li>Receipt photos on any transaction</li>
-                <li>Smart insights, trends &amp; subscription detection</li>
-                <li>PDF, CSV &amp; Excel reports</li>
-                <li>Private backup &amp; restore</li>
-              </ul>
-              <a class="plan__cta plan__cta--gold" href="#download"
-                >Get the app &amp; unlock</a
-              >
-            </article>
-
-            <figure class="plan__phone reveal" data-d="2">
-              <div class="phone">
-                <img
-                  src="/assets/spendflex/app/paywall.jpg"
-                  alt="The in-app Premium screen: own it forever for a €25 one-time payment marked best value, or €2.99 month by month"
-                  width="640"
-                  height="1390"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Straight from the app — buy once, own forever</figcaption>
-            </figure>
-          </div>
-          <p class="plans__note">
-            Prices in euros. Final pricing is shown in the app and may vary by
-            region.
-          </p>
-        </div>
-      </section>
-
-      <!-- ================================ CTA ================================ -->
-      <section class="cta" id="download">
-        <div class="shell reveal">
-          <img src="/assets/spendflex/icon-192.png" alt="" width="192" height="192" loading="lazy" />
-          <h2>Begin your <em>private ledger.</em></h2>
-          <p>
-            Seconds to your first entry. SpendFlex is free to download on
-            iPhone and Android.
-          </p>
-          <div class="stores" aria-label="Download SpendFlex">
-            <a
-              class="badge"
-              href="https://apps.apple.com/app/id6771418134"
-              aria-label="Download SpendFlex on the App Store"
-            >
-              <svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor">
-                <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
-              </svg>
-              <span><small>Download on the</small><strong>App Store</strong></span>
-            </a>
-            <a
-              class="badge"
-              href="https://play.google.com/store/apps/details?id=dev.caloto.spendflex"
-              aria-label="Get SpendFlex on Google Play"
-            >
-              <svg viewBox="0 0 512 512" aria-hidden="true" fill="currentColor">
-                <path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z" />
-              </svg>
-              <span><small>Get it on</small><strong>Google Play</strong></span>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-foot">
-      <div class="shell site-foot__row">
-        <span class="wordmark">Spend<b>Flex</b></span>
+    <footer class="foot deep">
+      <div class="wrap">
         <nav aria-label="Footer">
-          <a href="/">Caloto.dev</a>
           <a href="/spendflex/support/">Support</a>
           <a href="/spendflex/terms/">Terms</a>
           <a href="/spendflex/privacy/">Privacy</a>
           <a href="mailto:contact@caloto.dev">contact@caloto.dev</a>
+          <a href="/">More from caloto.dev</a>
         </nav>
-        <p class="site-foot__legal">
-          © 2026 caloto.dev — SpendFlex, a private money app. All rights
-          reserved. SpendFlex is a budgeting and expense-tracking tool developed
-          and operated by Alfredo Caloto (caloto.dev), Spain. It is not a bank,
-          payment or investment service. Contact:
-          <a href="mailto:contact@caloto.dev">contact@caloto.dev</a>.
-        </p>
+        <p>© 2026 caloto.dev. SpendFlex is a budgeting and expense-tracking tool developed and operated by Alfredo Caloto (caloto.dev), Spain. It is not a bank, payment or investment service. Contact: <a href="mailto:contact@caloto.dev">contact@caloto.dev</a>.</p>
       </div>
     </footer>
 
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "SpendFlex",
-        "applicationCategory": "FinanceApplication",
-        "operatingSystem": "iOS, Android",
-        "author": {
-          "@type": "Person",
-          "name": "Alfredo Caloto",
-          "url": "https://caloto.dev/"
-        },
-        "description": "Private, offline-first expense tracker and budget planner. Budgets, savings goals, insights and reports without bank login.",
-        "url": "https://caloto.dev/spendflex/",
-        "image": "https://caloto.dev/assets/spendflex/promo/promotional1.jpg",
-        "downloadUrl": [
-          "https://apps.apple.com/app/id6771418134",
-          "https://play.google.com/store/apps/details?id=dev.caloto.spendflex"
-        ],
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "EUR"
-        }
-      }
-    </script>
-
-    <script>
-      (function () {
-        var els = document.querySelectorAll(".reveal");
-        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        if (reduce || !("IntersectionObserver" in window)) {
-          els.forEach(function (el) { el.classList.add("in"); });
-          return;
-        }
-        var io = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("in");
-                io.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
-        );
-        els.forEach(function (el) { io.observe(el); });
-      })();
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpendFlex","applicationCategory":"FinanceApplication","operatingSystem":"iOS, Android","author":{"@type":"Person","name":"Alfredo Caloto","url":"https://caloto.dev/"},"description":"Private expense tracker and budget planner for iPhone and Android, with no account, no bank connection and no ads.","url":"https://caloto.dev/spendflex/","image":"https://caloto.dev/assets/spendflex/v3/og.jpg","downloadUrl":["https://apps.apple.com/app/id6771418134","https://play.google.com/store/apps/details?id=dev.caloto.spendflex"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"Premium, one-time payment","price":"25.00","priceCurrency":"EUR"}]}
     </script>
   </body>
 </html>

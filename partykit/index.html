@@ -3,492 +3,306 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script>document.documentElement.classList.add("js");</script>
-    <title>PartyKit — 13 Party Games in One App, Fully Offline</title>
-    <meta
-      name="description"
-      content="PartyKit turns one phone into game night: 13 pass-and-play party games — Impostor, Draw & Guess, Trivia and more. Offline, English & Spanish, no accounts."
-    />
+    <title>PartyKit — 18 party games on one phone</title>
+    <meta name="description" content="18 pass-and-play party games on one phone: Impostor, Mafia, Tune In, Trivia and more. Works offline, in English and Spanish, with no accounts." />
     <link rel="canonical" href="https://caloto.dev/partykit/" />
     <meta name="theme-color" content="#0F0D17" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="PartyKit" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="PartyKit — Pass the phone. Start the party." />
-    <meta
-      property="og:description"
-      content="13 pass-and-play party games in one app: secret roles, drawing chaos, rapid-fire trivia. Fully offline, English & Spanish, no accounts."
-    />
-    <meta property="og:image" content="https://caloto.dev/assets/partykit/promo/og.jpg" />
+    <meta property="og:description" content="18 pass-and-play party games on one phone: Impostor, Mafia, Tune In, Trivia and more. Works offline, in English and Spanish, with no accounts." />
+    <meta property="og:url" content="https://caloto.dev/partykit/" />
+    <meta property="og:image" content="https://caloto.dev/assets/partykit/v2/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta
-      property="og:image:alt"
-      content="Three PartyKit app screens on a night-purple glow background."
-    />
-    <meta property="og:url" content="https://caloto.dev/partykit/" />
+    <meta property="og:image:alt" content="PartyKit: 18 party games, one phone." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-    <meta property="og:locale" content="en_US" />
     <meta name="twitter:title" content="PartyKit — Pass the phone. Start the party." />
-    <meta name="twitter:description" content="13 pass-and-play party games in one app: secret roles, drawing chaos, rapid-fire trivia. Fully offline, English & Spanish, no accounts." />
-    <meta name="twitter:image" content="https://caloto.dev/assets/partykit/promo/og.jpg" />
+    <meta name="twitter:description" content="18 pass-and-play party games on one phone: Impostor, Mafia, Tune In, Trivia and more. Works offline, in English and Spanish, with no accounts." />
+    <meta name="twitter:image" content="https://caloto.dev/assets/partykit/v2/og.jpg" />
     <link rel="icon" href="/assets/partykit/icon-192.png" />
     <link rel="apple-touch-icon" href="/assets/partykit/icon-192.png" />
+    <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/partykit/landing.css" />
+    <link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="/partykit/landing.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-head">
-      <div class="shell site-head__row">
-        <a class="brand" href="/partykit/" aria-label="PartyKit home">
-          <img src="/assets/partykit/icon-192.png" alt="" width="192" height="192" />
-          <span class="wordmark">Party<b>Kit</b></span>
-        </a>
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#games">Games</a>
-          <a href="#inside">Inside</a>
-          <a href="#screens">Screens</a>
-          <a href="/partykit/support/">Support</a>
-        </nav>
-        <a class="head-cta" href="#download">Get the app</a>
-      </div>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top wrap">
+      <a class="brand" href="/partykit/" aria-label="PartyKit home"><img src="/assets/partykit/icon-192.png" alt="" width="40" height="40" />PartyKit</a>
+      <nav aria-label="Primary">
+        <a href="#games">Games</a>
+        <a href="#night">Party Night</a>
+        <a href="#premium">Premium</a>
+      </nav>
+      <a class="btn btn--small" href="#download">Get the app</a>
     </header>
 
     <main id="main">
-      <!-- ================================ Hero ================================ -->
-      <section class="hero" aria-label="Introduction">
-        <div class="hero__confetti" aria-hidden="true"></div>
-
-        <div class="shell hero__grid">
-          <div class="hero__copy reveal">
-            <p class="kicker">Pass-and-play party games</p>
-            <h1>Pass the phone. <em>Start the party.</em></h1>
-            <p class="hero__lead">
-              PartyKit turns one phone into game night: thirteen party games
-              with secret roles, drawing chaos, impossible dilemmas and
-              rapid-fire trivia. Fully offline, in English and Spanish, with no
-              accounts and no setup.
-            </p>
-
-            <div class="stores" aria-label="Download PartyKit">
-              <a
-                class="badge"
-                href="https://apps.apple.com/app/id6769780008"
-                aria-label="Download PartyKit on the App Store"
-              >
-                <svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor">
-                  <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
-                </svg>
-                <span><small>Download on the</small><strong>App Store</strong></span>
-              </a>
-              <a
-                class="badge"
-                href="https://play.google.com/store/apps/details?id=dev.caloto.partykit"
-                aria-label="Get PartyKit on Google Play"
-              >
-                <svg viewBox="0 0 512 512" aria-hidden="true" fill="currentColor">
-                  <path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z" />
-                </svg>
-                <span><small>Get it on</small><strong>Google Play</strong></span>
-              </a>
+      <section class="hero wrap">
+        <div class="hero__copy">
+          <h1>Pass the phone. <span>Start the party.</span></h1>
+          <p>18 party games on one phone. No cards, no accounts, no Wi-Fi needed. This one is called Tune In. Go on, have a turn.</p>
+          <div class="stores">
+              <a class="badge" href="https://apps.apple.com/app/id6769780008" aria-label="Download PartyKit on the App Store"><svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>Download on the</small>App Store</span></a>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=dev.caloto.partykit" aria-label="Get PartyKit on Google Play"><svg viewBox="0 0 512 512" aria-hidden="true" fill="currentColor"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg><span><small>Get it on</small>Google Play</span></a>
             </div>
+        </div>
 
-            <p class="trust">
-              <span>13 games</span>
-              <span>100% offline</span>
-              <span>EN · ES</span>
-            </p>
+        <div class="tune" id="tune">
+          <p class="tune__clue"><span>Your friend’s clue</span><strong id="clue">Airport sandwich</strong></p>
+          <div class="dial">
+            <svg viewBox="0 0 1000 540" id="dial" role="slider" tabindex="0" aria-label="Tune In dial" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Halfway between Cheap and Expensive">
+              <defs>
+                <linearGradient id="face" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4" /><stop offset=".5" stop-color="#5b4be8" /><stop offset="1" stop-color="#f0479a" /></linearGradient>
+                <clipPath id="half"><path d="M20 500a480 480 0 0 1 960 0z" /></clipPath>
+              </defs>
+              <path d="M20 500a480 480 0 0 1 960 0z" fill="url(#face)" />
+              <g clip-path="url(#half)"><g id="bands"></g></g>
+              <g id="ticks" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"></g>
+              <g id="needle">
+                <path d="M486 500 L496 92 h8 L514 500z" fill="#0f0d17" />
+                <circle cx="500" cy="92" r="60" fill="transparent" id="grab" />
+                <circle cx="500" cy="92" r="27" fill="#fff" stroke="#0f0d17" stroke-width="11" pointer-events="none" />
+              </g>
+              <path d="M350 500a150 150 0 0 1 300 0z" fill="#0f0d17" />
+              <text id="score" x="500" y="482" text-anchor="middle" fill="#fff">?</text>
+            </svg>
           </div>
-
-          <div class="hero__visual reveal" data-d="1" aria-label="PartyKit app screens">
-            <div class="shots">
-              <div class="shot shot--side">
-                <img
-                  src="/assets/partykit/app/impostor.jpg"
-                  alt="Impostor reveal screen: you are the impostor — don't show anyone"
-                  width="640"
-                  height="1001"
-                />
-              </div>
-              <div class="shot shot--main">
-                <img
-                  src="/assets/partykit/app/home.jpg"
-                  alt="PartyKit home screen with the games grid: Impostor, Draw and Guess, Most Likely To and more"
-                  width="640"
-                  height="1031"
-                  fetchpriority="high"
-                />
-              </div>
-              <div class="shot shot--side">
-                <img
-                  src="/assets/partykit/app/draw.jpg"
-                  alt="Draw and Guess in play: 49-second timer while Michael draws"
-                  width="640"
-                  height="1032"
-                />
-              </div>
-            </div>
+          <div class="tune__poles"><span id="left">Cheap</span><span id="right">Expensive</span></div>
+          <div class="tune__foot">
+            <p id="verdict" aria-live="polite">Drag the needle to where you think the clue sits.</p>
+            <button class="btn" id="reveal" type="button">Reveal the target</button>
           </div>
         </div>
       </section>
 
-      <!-- ============================ Stats strip ============================ -->
-      <section class="strip" aria-label="PartyKit in numbers">
-        <div class="shell strip__grid">
-          <div class="strip__item reveal">
-            <strong>13</strong>
-            <span>Games in one app</span>
+      <section class="games wrap" id="games">
+        <h2>What are we playing?</h2>
+        <div class="finder" id="finder" hidden>
+          <div class="count" role="group" aria-label="Number of players">
+            <button type="button" id="less" aria-label="Fewer players">−</button>
+            <output id="count" aria-live="polite">How many?</output>
+            <button type="button" id="more" aria-label="More players">+</button>
           </div>
-          <div class="strip__item reveal" data-d="1">
-            <strong>2</strong>
-            <span>Languages — EN&nbsp;·&nbsp;ES</span>
+          <div class="chips" role="group" aria-label="Filter by vibe">
+            <button type="button" aria-pressed="true" data-tag="">All</button>
+            <button type="button" aria-pressed="false" data-tag="teams">Teams</button>
+            <button type="button" aria-pressed="false" data-tag="bluff">Bluff</button>
+            <button type="button" aria-pressed="false" data-tag="brainy">Brainy</button>
+            <button type="button" aria-pressed="false" data-tag="active">Active</button>
+            <button type="button" aria-pressed="false" data-tag="creative">Creative</button>
+            <button type="button" aria-pressed="false" data-tag="chill">Chill</button>
+            <button type="button" aria-pressed="false" data-tag="couples">Couples</button>
           </div>
-          <div class="strip__item reveal" data-d="2">
-            <strong>0</strong>
-            <span>Accounts, ever</span>
-          </div>
-          <div class="strip__item reveal" data-d="3">
-            <strong>100%</strong>
-            <span>Offline — no internet</span>
-          </div>
+          <button class="btn btn--hot" type="button" id="surprise">Surprise me</button>
         </div>
-      </section>
-
-      <!-- ============================== Lineup =============================== -->
-      <section class="lineup" id="games">
-        <div class="shell">
-          <div class="lineup__head reveal">
-            <p class="kicker">The lineup</p>
-            <h2>Thirteen games. <em>One phone.</em></h2>
-            <p>
-              Every game is pass-and-play: choose a mode, hand the phone around,
-              and the app reveals to each player only what they should see.
-            </p>
-          </div>
-
-          <div class="games">
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🕵️</span>
+        <p class="games__status" id="status" aria-live="polite">All 18 games, each with its rules built in.</p>
+        <ul class="grid" id="grid">
+            <li class="game" data-min="2" data-max="16" data-tags="teams couples brainy" data-name="Tune In" style="--c:#4F46E5;view-transition-name:g-spectrum">
+              <span class="game__mark" aria-hidden="true">📡</span>
+              <span class="game__icon" aria-hidden="true">📡</span><em>New</em>
+              <h3>Tune In</h3>
+              <p>Are you on the same wavelength?</p>
+              <small>2–16 <span>players</span> · ~20 min</small>
+            </li>
+            <li class="game" data-min="5" data-max="16" data-tags="bluff" data-name="Mafia" style="--c:#475569;view-transition-name:g-mafia">
+              <span class="game__mark" aria-hidden="true">🌙</span>
+              <span class="game__icon" aria-hidden="true">🌙</span><em>New</em>
+              <h3>Mafia</h3>
+              <p>The village sleeps… someone doesn't</p>
+              <small>5–16 <span>players</span> · ~30 min</small>
+            </li>
+            <li class="game" data-min="2" data-max="8" data-tags="creative chill" data-name="Blind Story" style="--c:#F59E0B;view-transition-name:g-blindstory">
+              <span class="game__mark" aria-hidden="true">📖</span>
+              <span class="game__icon" aria-hidden="true">📖</span><em>New</em>
+              <h3>Blind Story</h3>
+              <p>Only the last line survives</p>
+              <small>2–8 <span>players</span> · ~15 min</small>
+            </li>
+            <li class="game" data-min="2" data-max="8" data-tags="brainy couples" data-name="Safe Bet" style="--c:#0891B2;view-transition-name:g-confidence">
+              <span class="game__mark" aria-hidden="true">🎯</span>
+              <span class="game__icon" aria-hidden="true">🎯</span><em>New</em>
+              <h3>Safe Bet</h3>
+              <p>How well do you really know them?</p>
+              <small>2–8 <span>players</span> · ~15 min</small>
+            </li>
+            <li class="game" data-min="4" data-max="12" data-tags="teams active" data-name="Three Rounds" style="--c:#0D9488;view-transition-name:g-threerounds">
+              <span class="game__mark" aria-hidden="true">🎭</span>
+              <span class="game__icon" aria-hidden="true">🎭</span><em>New</em>
+              <h3>Three Rounds</h3>
+              <p>Same cards. Three ways to guess.</p>
+              <small>4–12 <span>players</span> · ~30 min</small>
+            </li>
+            <li class="game" data-min="3" data-max="12" data-tags="bluff" data-name="Impostor" style="--c:#7C3AED;view-transition-name:g-impostor">
+              <span class="game__mark" aria-hidden="true">🕵️</span>
+              <span class="game__icon" aria-hidden="true">🕵️</span>
               <h3>Impostor</h3>
-              <p>One player gets a different word. Discuss, vote, unmask.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🎨</span>
+              <p>Blend in… or be caught</p>
+              <small>3–12 <span>players</span> · ~15 min</small>
+            </li>
+            <li class="game" data-min="4" data-max="12" data-tags="teams active creative" data-name="Draw &amp; Guess" style="--c:#2563EB;view-transition-name:g-pictionary">
+              <span class="game__mark" aria-hidden="true">🎨</span>
+              <span class="game__icon" aria-hidden="true">🎨</span>
               <h3>Draw &amp; Guess</h3>
-              <p>Teams race to draw and guess before the timer runs out.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🏆</span>
+              <p>Draw fast, think faster</p>
+              <small>4–12 <span>players</span> · ~20 min</small>
+            </li>
+            <li class="game" data-min="3" data-max="12" data-tags="chill" data-name="Most Likely To" style="--c:#D97706;view-transition-name:g-likely">
+              <span class="game__mark" aria-hidden="true">🏆</span>
+              <span class="game__icon" aria-hidden="true">🏆</span>
               <h3>Most Likely To</h3>
-              <p>Read a prompt, nominate who fits best. MVP ceremony at the end.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🔥</span>
+              <p>Who's most guilty?</p>
+              <small>3–12 <span>players</span> · ~15 min</small>
+            </li>
+            <li class="game" data-min="2" data-max="12" data-tags="chill couples" data-name="Truth or Dare" style="--c:#DC2626;view-transition-name:g-tod">
+              <span class="game__mark" aria-hidden="true">🔥</span>
+              <span class="game__icon" aria-hidden="true">🔥</span>
               <h3>Truth or Dare</h3>
-              <p>The classic, with curated prompts in multiple tones.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🙅</span>
+              <p>How brave are you?</p>
+              <small>2–12 <span>players</span> · ~20 min</small>
+            </li>
+            <li class="game" data-min="3" data-max="12" data-tags="chill" data-name="Never Have I Ever" style="--c:#059669;view-transition-name:g-neverever">
+              <span class="game__mark" aria-hidden="true">🙅</span>
+              <span class="game__icon" aria-hidden="true">🙅</span>
               <h3>Never Have I Ever</h3>
-              <p>Reveal past experiences — with a lives system.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🤔</span>
+              <p>How innocent are you?</p>
+              <small>3–12 <span>players</span> · ~15 min</small>
+            </li>
+            <li class="game" data-min="2" data-max="12" data-tags="chill couples" data-name="Would You Rather" style="--c:#9333EA;view-transition-name:g-wyr">
+              <span class="game__mark" aria-hidden="true">🤔</span>
+              <span class="game__icon" aria-hidden="true">🤔</span>
               <h3>Would You Rather</h3>
-              <p>Moral dilemmas. Vote privately, reveal together.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🧠</span>
+              <p>There's no right answer</p>
+              <small>2–12 <span>players</span> · ~10 min</small>
+            </li>
+            <li class="game" data-min="2" data-max="10" data-tags="brainy" data-name="Trivia" style="--c:#0891B2;view-transition-name:g-trivia">
+              <span class="game__mark" aria-hidden="true">🧠</span>
+              <span class="game__icon" aria-hidden="true">🧠</span>
               <h3>Trivia</h3>
-              <p>Collect topic tiles in lives-based, quiz-wheel progression.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🤐</span>
+              <p>How much do you know?</p>
+              <small>2–10 <span>players</span> · ~15 min</small>
+            </li>
+            <li class="game" data-min="4" data-max="24" data-tags="teams active" data-name="Forbidden Word" style="--c:#E11D48;view-transition-name:g-forbidden">
+              <span class="game__mark" aria-hidden="true">🤐</span>
+              <span class="game__icon" aria-hidden="true">🤐</span>
               <h3>Forbidden Word</h3>
-              <p>Describe the word without saying the forbidden hints.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🎙️</span>
+              <p>Words you can't say</p>
+              <small>4–24 <span>players</span> · ~20 min</small>
+            </li>
+            <li class="game" data-min="2" data-max="12" data-tags="chill" data-name="Hot Seat" style="--c:#F59E0B;view-transition-name:g-hotseat">
+              <span class="game__mark" aria-hidden="true">🪑</span>
+              <span class="game__icon" aria-hidden="true">🪑</span>
               <h3>Hot Seat</h3>
-              <p>Rapid-fire questions while the group controls the timer.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">💣</span>
+              <p>Can you take the heat?</p>
+              <small>2–12 <span>players</span> · ~15 min</small>
+            </li>
+            <li class="game" data-min="2" data-max="12" data-tags="active" data-name="Pass the Bomb" style="--c:#EF4444;view-transition-name:g-bomb">
+              <span class="game__mark" aria-hidden="true">💣</span>
+              <span class="game__icon" aria-hidden="true">💣</span>
               <h3>Pass the Bomb</h3>
-              <p>Fit the topic and pass the phone before it explodes.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🤥</span>
+              <p>Don't be holding it when it blows</p>
+              <small>2–12 <span>players</span> · ~10 min</small>
+            </li>
+            <li class="game" data-min="3" data-max="12" data-tags="bluff creative" data-name="Two Truths &amp; a Lie" style="--c:#14B8A6;view-transition-name:g-twotruths">
+              <span class="game__mark" aria-hidden="true">🤥</span>
+              <span class="game__icon" aria-hidden="true">🤥</span>
               <h3>Two Truths &amp; a Lie</h3>
-              <p>Type two truths and one lie; the group debates and guesses.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">💕</span>
+              <p>Spot the lie</p>
+              <small>3–12 <span>players</span> · ~15 min</small>
+            </li>
+            <li class="game" data-min="2" data-max="2" data-tags="couples" data-name="Couples" style="--c:#EC4899;view-transition-name:g-couples">
+              <span class="game__mark" aria-hidden="true">💕</span>
+              <span class="game__icon" aria-hidden="true">💕</span>
               <h3>Couples</h3>
-              <p>A two-player date-night deck — sweet, deep or spicy.</p>
-            </article>
-            <article class="game reveal">
-              <span class="game__emoji" aria-hidden="true">🗣️</span>
+              <p>Just the two of you</p>
+              <small>2 <span>players</span> · ~20 min</small>
+            </li>
+            <li class="game" data-min="3" data-max="12" data-tags="creative bluff" data-name="Who Said It?" style="--c:#F97316;view-transition-name:g-whosaidit">
+              <span class="game__mark" aria-hidden="true">🗣️</span>
+              <span class="game__icon" aria-hidden="true">🗣️</span>
               <h3>Who Said It?</h3>
-              <p>Everyone answers the same silly prompt; vote the funniest.</p>
-            </article>
+              <p>Guess the author</p>
+              <small>3–12 <span>players</span> · ~15 min</small>
+            </li>
+        </ul>
+      </section>
 
-            <article class="game game--night reveal">
-              <span class="game__emoji" aria-hidden="true">🎉</span>
-              <div>
-                <h3><b>Party Night</b> — chain them all</h3>
-                <p>
-                  Build a shuffled lineup for your crew and play game after game
-                  with a single "Next game" tap. One session, no dead ends, no
-                  re-typing names.
-                </p>
-              </div>
-            </article>
+      <section class="night wrap" id="night">
+        <div class="night__panel">
+          <div class="night__copy">
+            <h2>One tap plans the whole night.</h2>
+            <p>Tell Party Night who is here and roughly how long you have. It lines up games that fit your group, then moves you from one to the next without typing a name twice.</p>
+            <ol class="lineup" aria-label="An example lineup">
+              <li><span aria-hidden="true">🗣️</span>Who Said It?</li>
+              <li><span aria-hidden="true">🎭</span>Three Rounds</li>
+              <li><span aria-hidden="true">📖</span>Blind Story</li>
+              <li><span aria-hidden="true">🎯</span>Safe Bet</li>
+            </ol>
+          </div>
+          <div class="phone"><img src="/assets/partykit/v2/party.webp" alt="Party Night setup: choose about 10, 20 or 40 minutes and preview the lineup" width="720" height="1565" loading="lazy" /></div>
+        </div>
+      </section>
+
+      <section class="host wrap">
+        <h2>The phone runs the game. You run your mouth.</h2>
+        <div class="host__row">
+          <figure class="host__item" style="--c:#475569">
+            <div class="phone"><img src="/assets/partykit/v2/mafia-role.webp" alt="Mafia role card telling Lucas he is the Mafia" width="720" height="1565" loading="lazy" /></div>
+            <figcaption><strong>Secrets stay secret</strong>Words, roles and votes hide behind a pass screen until the right person is holding the phone.</figcaption>
+          </figure>
+          <figure class="host__item" style="--c:#e11d48">
+            <div class="phone"><img src="/assets/partykit/v2/forbidden.webp" alt="Forbidden Word: describe London without saying Thames, Big Ben, England, tube or queen" width="720" height="1565" loading="lazy" /></div>
+            <figcaption><strong>It keeps time and score</strong>Timers, turns, teams and points are handled, and timers pause if you leave the app.</figcaption>
+          </figure>
+          <figure class="host__item" style="--c:#7c3aed">
+            <div class="phone"><img src="/assets/partykit/v2/stats.webp" alt="Hall of Fame podium with Emma first on 15 wins" width="720" height="1565" loading="lazy" /></div>
+            <figcaption><strong>It never forgets who won</strong>A Hall of Fame, a podium and more than 30 achievements for your group to argue about.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="premium wrap" id="premium">
+        <h2>Free gets the party started.</h2>
+        <div class="plans">
+          <div>
+            <h3>Free</h3>
+            <ul><li>All 18 games</li><li>Party Night and Hall of Fame</li><li>English and Spanish</li><li>Shows ads</li></ul>
+          </div>
+          <div class="plans__hot">
+            <h3>Premium</h3>
+            <ul><li>Extra packs and categories</li><li>Your own custom content</li><li>No ads</li><li>Monthly, yearly or lifetime</li></ul>
           </div>
         </div>
       </section>
 
-      <!-- ============================== Features ============================== -->
-      <section class="features" id="inside">
-        <div class="shell features__grid">
-          <div class="features__intro reveal">
-            <p class="kicker">Built for the room</p>
-            <h2>The phone becomes <em>the host.</em></h2>
-            <p>
-              No boards, no cards, no downloads for your friends. One phone runs
-              the whole night — and everyone plays.
-            </p>
-          </div>
-
-          <div class="features__list">
-            <article class="feature reveal">
-              <span class="feature__num" aria-hidden="true">01</span>
-              <div>
-                <h3>Fair play, guaranteed</h3>
-                <p>
-                  Every secret sits behind a <b>pass screen</b> with
-                  hold-to-reveal cards — the phone-holder can't peek at roles,
-                  answers or votes before they should.
-                </p>
-              </div>
-            </article>
-            <article class="feature reveal" data-d="1">
-              <span class="feature__num" aria-hidden="true">02</span>
-              <div>
-                <h3>Zero-friction rounds</h3>
-                <p>
-                  Every game explains itself the first time you open it, saved
-                  players rejoin in one tap, and <b>Rematch</b> re-runs the same
-                  setup instantly with fresh content.
-                </p>
-              </div>
-            </article>
-            <article class="feature reveal" data-d="2">
-              <span class="feature__num" aria-hidden="true">03</span>
-              <div>
-                <h3>A Hall of Fame that remembers</h3>
-                <p>
-                  Wins, records and <b>12 unlockable achievements</b> persist
-                  across sessions — plus shareable winner cards for the group
-                  chat.
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- =============================== Screens =============================== -->
-      <section class="screens" id="screens">
-        <div class="shell">
-          <div class="screens__head reveal">
-            <div>
-              <p class="kicker">Inside the app</p>
-              <h2>Made to be passed around.</h2>
+      <section class="cta wrap" id="download">
+        <img src="/assets/partykit/icon-192.png" alt="" width="112" height="112" loading="lazy" />
+        <h2>Be the friend who brings the games.</h2>
+        <div class="stores">
+              <a class="badge" href="https://apps.apple.com/app/id6769780008" aria-label="Download PartyKit on the App Store"><svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>Download on the</small>App Store</span></a>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=dev.caloto.partykit" aria-label="Get PartyKit on Google Play"><svg viewBox="0 0 512 512" aria-hidden="true" fill="currentColor"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg><span><small>Get it on</small>Google Play</span></a>
             </div>
-            <p class="screens__hint">Swipe &rarr;</p>
-          </div>
-
-          <div
-            class="gallery"
-            role="region"
-            aria-label="App screenshots"
-            tabindex="0"
-          >
-            <figure class="reveal">
-              <div class="shot">
-                <img
-                  src="/assets/partykit/app/trivia.jpg"
-                  alt="Trivia in play: which war ended with the Treaty of Versailles, with answer options"
-                  width="640"
-                  height="1097"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Rapid-fire trivia</figcaption>
-            </figure>
-            <figure class="reveal" data-d="1">
-              <div class="shot">
-                <img
-                  src="/assets/partykit/app/vote.jpg"
-                  alt="Would You Rather vote screen with players choosing between options A and B"
-                  width="640"
-                  height="1031"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Vote &amp; reveal together</figcaption>
-            </figure>
-            <figure class="reveal" data-d="2">
-              <div class="shot">
-                <img
-                  src="/assets/partykit/app/howto.jpg"
-                  alt="How to Play sheet for Draw and Guess with setup, drawing, guessing and winning steps"
-                  width="640"
-                  height="1101"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Every game explains itself</figcaption>
-            </figure>
-            <figure class="reveal" data-d="3">
-              <div class="shot">
-                <img
-                  src="/assets/partykit/app/players.jpg"
-                  alt="Players screen with saved names ready to rejoin the next game"
-                  width="640"
-                  height="1055"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption>Add friends once</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============================== Premium =============================== -->
-      <section class="premium" aria-label="PartyKit Premium">
-        <div class="shell premium__grid">
-          <div class="reveal">
-            <p class="kicker">Premium</p>
-            <h2>Free to play. <em>Premium for the deep cuts.</em></h2>
-            <p>
-              The core night is free. Premium unlocks every content category,
-              removes ads and opens custom rules when your group wants the game
-              its own way.
-            </p>
-          </div>
-          <ul class="premium__list reveal" data-d="1">
-            <li>All paid content categories unlocked</li>
-            <li>No ads between rounds</li>
-            <li>Custom win scores &amp; word counts</li>
-            <li>One purchase inside the app — that's it</li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- ================================ CTA ================================ -->
-      <section class="cta" id="download">
-        <div class="shell reveal">
-          <img src="/assets/partykit/icon-192.png" alt="" width="192" height="192" loading="lazy" />
-          <h2>Be the friend who <em>brings the games.</em></h2>
-          <p>
-            Free to download on iPhone and Android. Works with the Wi-Fi off and
-            the music up.
-          </p>
-          <div class="stores" aria-label="Download PartyKit">
-            <a
-              class="badge"
-              href="https://apps.apple.com/app/id6769780008"
-              aria-label="Download PartyKit on the App Store"
-            >
-              <svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor">
-                <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
-              </svg>
-              <span><small>Download on the</small><strong>App Store</strong></span>
-            </a>
-            <a
-              class="badge"
-              href="https://play.google.com/store/apps/details?id=dev.caloto.partykit"
-              aria-label="Get PartyKit on Google Play"
-            >
-              <svg viewBox="0 0 512 512" aria-hidden="true" fill="currentColor">
-                <path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z" />
-              </svg>
-              <span><small>Get it on</small><strong>Google Play</strong></span>
-            </a>
-          </div>
-        </div>
+        <p>Free on iPhone and Android. Rated 17+ on the App Store.</p>
       </section>
     </main>
 
-    <footer class="site-foot">
-      <div class="shell site-foot__row">
-        <span class="wordmark">Party<b>Kit</b></span>
-        <nav aria-label="Footer">
-          <a href="/">Caloto.dev</a>
-          <a href="/partykit/support/">Support</a>
-          <a href="/partykit/terms/">Terms</a>
-          <a href="/partykit/privacy/">Privacy</a>
-          <a href="mailto:contact@caloto.dev">contact@caloto.dev</a>
-        </nav>
-        <p class="site-foot__legal">
-          © 2026 caloto.dev — PartyKit, party games for everyone. All rights
-          reserved.
-        </p>
-      </div>
+    <footer class="foot wrap">
+      <nav aria-label="Footer">
+        <a href="/partykit/support/">Support</a>
+        <a href="/partykit/terms/">Terms</a>
+        <a href="/partykit/privacy/">Privacy</a>
+        <a href="mailto:contact@caloto.dev">contact@caloto.dev</a>
+        <a href="/">More from caloto.dev</a>
+      </nav>
+      <p>© 2026 caloto.dev. PartyKit is made by Alfredo Caloto in Asturias, Spain.</p>
     </footer>
 
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "PartyKit: Party Games",
-        "applicationCategory": "GameApplication",
-        "operatingSystem": "iOS, Android",
-        "author": {
-          "@type": "Person",
-          "name": "Alfredo Caloto",
-          "url": "https://caloto.dev/"
-        },
-        "description": "13 pass-and-play party games in one app: Impostor, Draw & Guess, Trivia and more. Fully offline, English & Spanish, no accounts.",
-        "url": "https://caloto.dev/partykit/",
-        "image": "https://caloto.dev/assets/partykit/promo/og.jpg",
-        "downloadUrl": [
-          "https://apps.apple.com/app/id6769780008",
-          "https://play.google.com/store/apps/details?id=dev.caloto.partykit"
-        ],
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "EUR"
-        }
-      }
-    </script>
-
-    <script>
-      (function () {
-        var els = document.querySelectorAll(".reveal");
-        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        if (reduce || !("IntersectionObserver" in window)) {
-          els.forEach(function (el) { el.classList.add("in"); });
-          return;
-        }
-        var io = new IntersectionObserver(
-          function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("in");
-                io.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
-        );
-        els.forEach(function (el) { io.observe(el); });
-      })();
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"PartyKit: Party Games","applicationCategory":"GameApplication","operatingSystem":"iOS, Android","author":{"@type":"Person","name":"Alfredo Caloto","url":"https://caloto.dev/"},"description":"18 pass-and-play party games on one phone: Impostor, Mafia, Tune In, Trivia and more. Works offline, in English and Spanish, with no accounts.","url":"https://caloto.dev/partykit/","image":"https://caloto.dev/assets/partykit/v2/og.jpg","downloadUrl":["https://apps.apple.com/app/id6769780008","https://play.google.com/store/apps/details?id=dev.caloto.partykit"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
     </script>
   </body>
 </html>
