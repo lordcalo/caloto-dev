@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join a group on Flipjury</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="You've been invited to a group on Flipjury." />
+    <meta property="og:title" content="Join my group on Flipjury" />
+    <meta property="og:description" content="Rate films, games and albums together. Scores stay blind until you've rated." />
+    <link rel="stylesheet" href="/flipjury/flipjury.css" />
+  </head>
+  <body>
+    <main>
+      <p class="wordmark">Flipjury</p>
+
+      <section id="valid" hidden>
+        <h1 data-i18n="title">You're invited to a group</h1>
+        <p class="lead" data-i18n="lead">Open the invite in the Flipjury app to see the group and join it.</p>
+        <div class="code-box">
+          <small data-i18n="codeLabel">Invite code</small>
+          <span class="code" id="code"></span>
+        </div>
+        <a class="button" id="open" href="/flipjury/" data-i18n="open">Open in Flipjury</a>
+        <p class="note" data-i18n="noApp">
+          Don't have the app yet? Flipjury is coming soon to iPhone and Android. Once it's installed, open this link
+          again or type the code in Join with a code. Invites last 7 days.
+        </p>
+      </section>
+
+      <section id="invalid" hidden>
+        <h1 data-i18n="badTitle">This invite link doesn't work</h1>
+        <p class="lead" data-i18n="badLead">
+          The code in the link is incomplete or mistyped. Ask the person who invited you for a new link, or type the
+          code in the app.
+        </p>
+      </section>
+
+      <noscript>
+        <p class="lead">Open this link on your phone with Flipjury installed to join the group.</p>
+      </noscript>
+
+      <p class="note"><a href="/flipjury/" data-i18n="about">What is Flipjury?</a></p>
+      <footer>
+        <p data-i18n="who">Flipjury is developed and operated by Alfredo Caloto (caloto.dev), Spain.</p>
+        <p><a href="mailto:contact@caloto.dev">contact@caloto.dev</a></p>
+      </footer>
+    </main>
+    <script>
+      (function () {
+        // Same rules as the app's parseInviteCode: 8 characters from this alphabet, spaces and dashes ignored.
+        var ALPHABET = /^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{8}$/;
+        var m = location.pathname.match(/^\/flipjury\/join\/([^/]+)\/?$/);
+        var raw = m ? decodeURIComponent(m[1]) : "";
+        var code = raw.replace(/[\s-]/g, "").toUpperCase();
+        var ok = ALPHABET.test(code);
+
+        if (ok) {
+          document.getElementById("code").textContent = code;
+          document.getElementById("open").href = "flipjury://join/" + code;
+          document.getElementById("valid").hidden = false;
+        } else {
+          document.getElementById("invalid").hidden = false;
+        }
+
+        if (!/^es\b/i.test(navigator.language || "")) return;
+        var es = {
+          title: "Te han invitado a un grupo",
+          lead: "Abre la invitación en la app de Flipjury para ver el grupo y unirte.",
+          codeLabel: "Código de invitación",
+          open: "Abrir en Flipjury",
+          noApp: "¿Aún no tienes la app? Flipjury llega muy pronto a iPhone y Android. Cuando la tengas, vuelve a abrir este enlace o escribe el código en Unirse con un código. Las invitaciones duran 7 días.",
+          badTitle: "Este enlace de invitación no funciona",
+          badLead: "El código del enlace está incompleto o mal escrito. Pide un enlace nuevo a quien te invitó, o escribe el código en la app.",
+          about: "¿Qué es Flipjury?",
+          who: "Flipjury está desarrollada y gestionada por Alfredo Caloto (caloto.dev), España."
+        };
+        document.documentElement.lang = "es";
+        document.title = "Únete a un grupo en Flipjury";
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var v = es[el.getAttribute("data-i18n")];
+          if (v) el.textContent = v;
+        });
+      })();
+    </script>
+  </body>
+</html>

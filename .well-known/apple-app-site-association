@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["X68TNDA2UA.dev.caloto.flipjury"],
+        "components": [
+          { "/": "/flipjury/join/*", "comment": "Flipjury group invites" }
+        ]
+      }
+    ]
+  }
+}
