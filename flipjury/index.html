@@ -9,8 +9,8 @@
       content="Flipjury is a group ratings app for films, series, games, albums, books and board games. Everyone scores blind; the scores show once you've rated. Coming soon to iPhone and Android."
     />
     <link rel="canonical" href="https://caloto.dev/flipjury/" />
-    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#C9CFB6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14160F" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Flipjury" />
     <meta property="og:title" content="Flipjury — Rate it together, blind" />
@@ -19,16 +19,34 @@
       content="A group ratings app: everyone scores blind, and the scores show once you've rated. Coming soon to iPhone and Android."
     />
     <meta property="og:url" content="https://caloto.dev/flipjury/" />
+    <meta property="og:image" content="https://caloto.dev/flipjury/brand/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Flipjury logo: a digital 8 made of an F and a J." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/flipjury/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/flipjury/brand/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/flipjury/brand/icon-180.png" />
     <link rel="stylesheet" href="/flipjury/flipjury.css" />
   </head>
   <body>
     <main>
-      <p class="wordmark">Flipjury</p>
+      <p class="wordmark">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/flipjury/brand/symbol-dark.svg" />
+          <img src="/flipjury/brand/symbol.svg" alt="" width="24" height="32" />
+        </picture>
+        Flipjury
+      </p>
       <h1 data-i18n="title">Rate it together. Blind.</h1>
       <p class="lead" data-i18n="lead">
         Finish a film, a game or an album with your people, and each of you gives a score. You only see the others'
         scores once you've given yours.
       </p>
+      <picture class="scores">
+        <source media="(prefers-color-scheme: dark)" srcset="/flipjury/brand/scores-dark.svg" />
+        <img src="/flipjury/brand/scores.svg" alt="Two scores on a display: an 8.5, and one that is still hidden." width="904" height="236" data-i18n-alt="scores" />
+      </picture>
       <ul class="group">
         <li>
           <strong data-i18n="p1t">Blind scores</strong>
@@ -67,6 +85,7 @@
           p3b: "Tú solo, en pareja o hasta 20 amigos. Cada uno elige 5 estrellas o de 0 a 10.",
           p4t: "Entrad con un enlace o un código",
           p4b: "Comparte un enlace de invitación o lee en voz alta el código de 8 letras.",
+          scores: "Dos notas en una pantalla: un 8,5 y otra sin destapar.",
           soon: "Muy pronto en iPhone y Android.",
           who: "Flipjury está desarrollada y gestionada por Alfredo Caloto (caloto.dev), España."
         };
@@ -75,6 +94,9 @@
         document.querySelectorAll("[data-i18n]").forEach(function (el) {
           var v = es[el.getAttribute("data-i18n")];
           if (v) el.textContent = v;
+        });
+        document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+          el.alt = es[el.getAttribute("data-i18n-alt")];
         });
       })();
     </script>
