@@ -14,8 +14,9 @@ Web estatica para publicar `caloto.dev` gratis en Cloudflare Pages.
 - `/spendflex/privacy/`
 - `/spendflex/terms/`
 - `/flipjury/` (pre-launch page, EN/ES)
+- `/flipjury/privacy/` and `/flipjury/support/` (EN; ES in `es/`; `support` is also where Google Play sends whoever wants their account deleted)
 - `/flipjury/join/<CODE>` (group invite page; `_redirects` rewrites every code to `/flipjury/join/`, noindex in `_headers`)
-- `/.well-known/apple-app-site-association` (iOS universal links for Flipjury invites; served as JSON by `_headers`). `assetlinks.json` for Android is pending the Play signing key fingerprint
+- `/.well-known/apple-app-site-association` (iOS universal links for Flipjury invites; served as JSON by `_headers`). `assetlinks.json` is the same for Android, with the fingerprint of Play's signing key
 
 ## Desarrollo local
 

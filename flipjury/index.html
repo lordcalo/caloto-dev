@@ -68,7 +68,7 @@
       <p class="note" data-i18n="soon">Coming soon to iPhone and Android.</p>
       <footer>
         <p data-i18n="who">Flipjury is developed and operated by Alfredo Caloto (caloto.dev), Spain.</p>
-        <p><a href="mailto:contact@caloto.dev">contact@caloto.dev</a> · <a href="/">caloto.dev</a></p>
+        <p><a href="/flipjury/privacy/" data-i18n="privacy">Privacy</a> · <a href="/flipjury/support/" data-i18n="support">Support</a> · <a href="mailto:contact@caloto.dev">contact@caloto.dev</a> · <a href="/">caloto.dev</a></p>
       </footer>
     </main>
     <script>
@@ -87,7 +87,9 @@
           p4b: "Comparte un enlace de invitación o lee en voz alta el código de 8 letras.",
           scores: "Dos notas en una pantalla: un 8,5 y otra sin destapar.",
           soon: "Muy pronto en iPhone y Android.",
-          who: "Flipjury está desarrollada y gestionada por Alfredo Caloto (caloto.dev), España."
+          who: "Flipjury está desarrollada y gestionada por Alfredo Caloto (caloto.dev), España.",
+          privacy: "Privacidad",
+          support: "Soporte"
         };
         document.documentElement.lang = "es";
         document.title = "Flipjury — Puntuad juntos, a ciegas";
@@ -95,6 +97,8 @@
           var v = es[el.getAttribute("data-i18n")];
           if (v) el.textContent = v;
         });
+        document.querySelector('[data-i18n="privacy"]').href += "es/";
+        document.querySelector('[data-i18n="support"]').href += "es/";
         document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
           el.alt = es[el.getAttribute("data-i18n-alt")];
         });
