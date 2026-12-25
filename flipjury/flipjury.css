@@ -1,22 +1,26 @@
 :root {
   color-scheme: light dark;
-  --bg: #c9cfb6;
-  --card: #dee2d0;
-  --text: #1b1f16;
-  --muted: #464b3e;
-  --line: rgba(27, 31, 22, 0.2);
-  --accent: #1b1f16;
-  --accent-text: #dee2d0;
+  --bg: #ff4a1c;
+  --card: #fff6e3;
+  --text: #14130f;
+  --muted: #2e120a;
+  --on-card: #5d574a;
+  --line: rgba(20, 19, 15, 0.22);
+  --accent: #14130f;
+  --accent-text: #fff6e3;
 }
+/* Privacy and support are to be read: on bone, with no orange behind the text. */
+:root:has(.text) { --bg: #fff6e3; --muted: #5d574a; }
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #14160f;
-    --card: #1f2218;
-    --text: #dde5c4;
-    --muted: #a1a78e;
-    --line: rgba(221, 229, 196, 0.18);
-    --accent: #dde5c4;
-    --accent-text: #14160f;
+  :root, :root:has(.text) {
+    --bg: #14130f;
+    --card: #221f19;
+    --text: #fff6e3;
+    --muted: #b9b09d;
+    --on-card: #b9b09d;
+    --line: rgba(255, 246, 227, 0.18);
+    --accent: #fff6e3;
+    --accent-text: #14130f;
   }
 }
 * { box-sizing: border-box; }
@@ -50,9 +54,9 @@ h1 { margin: 32px 0 8px; text-wrap: balance; font-size: 2.25rem; line-height: 1.
 .group li { padding: 14px 16px; }
 .group li + li { border-top: 0.5px solid var(--line); margin-left: 16px; padding-left: 0; }
 .group strong { display: block; font-weight: 600; }
-.group span { display: block; color: var(--muted); font-size: 0.9375rem; }
+.group span { display: block; color: var(--on-card); font-size: 0.9375rem; }
 .code-box { margin: 0 0 24px; padding: 20px 16px; background: var(--card); border-radius: 12px; text-align: center; }
-.code-box small { display: block; color: var(--muted); font-size: 0.875rem; }
+.code-box small { display: block; color: var(--on-card); font-size: 0.875rem; }
 .code {
   display: block;
   margin-top: 6px;
