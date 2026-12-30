@@ -3,106 +3,198 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>(function(){var h={"en":"/flipjury/","es":"/flipjury/es/","fr":"/flipjury/fr/","de":"/flipjury/de/","it":"/flipjury/it/","pt":"/flipjury/pt/"},p=[],i,l;try{p.push(localStorage.getItem("lang"))}catch(e){}p=p.concat(navigator.languages||[navigator.language]);for(i=0;i<p.length;i++){l=(p[i]||"").slice(0,2).toLowerCase();if(h[l]){if(l!=="en")location.replace(h[l]+location.search+location.hash);return}}})()</script>
     <title>Flipjury — Rate it together, blind</title>
-    <meta
-      name="description"
-      content="Flipjury is a group ratings app for films, series, games, albums, books and board games. Everyone scores blind; the scores show once you've rated. Coming soon to iPhone and Android."
-    />
+    <meta name="description" content="You finish a film, a game or an album and each of you scores it without seeing the other’s. Then you flip them, all at once. Free on iPhone." />
     <link rel="canonical" href="https://caloto.dev/flipjury/" />
-    <meta name="theme-color" content="#FF4A1C" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#14130F" media="(prefers-color-scheme: dark)" />
+    <link rel="alternate" hreflang="en" href="https://caloto.dev/flipjury/" />
+    <link rel="alternate" hreflang="es" href="https://caloto.dev/flipjury/es/" />
+    <link rel="alternate" hreflang="fr" href="https://caloto.dev/flipjury/fr/" />
+    <link rel="alternate" hreflang="de" href="https://caloto.dev/flipjury/de/" />
+    <link rel="alternate" hreflang="it" href="https://caloto.dev/flipjury/it/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://caloto.dev/flipjury/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://caloto.dev/flipjury/" />
+    <meta name="theme-color" content="#FFF6E3" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Flipjury" />
-    <meta property="og:title" content="Flipjury — Rate it together, blind" />
-    <meta
-      property="og:description"
-      content="A group ratings app: everyone scores blind, and the scores show once you've rated. Coming soon to iPhone and Android."
-    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Flipjury — Two stars? Seriously?" />
+    <meta property="og:description" content="You finish a film, a game or an album and each of you scores it without seeing the other’s. Then you flip them, all at once. Free on iPhone." />
     <meta property="og:url" content="https://caloto.dev/flipjury/" />
-    <meta property="og:image" content="https://caloto.dev/flipjury/brand/share.png" />
+    <meta property="og:image" content="https://caloto.dev/assets/flipjury/v1/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="The Flipjury logo: a digital 8 made of an F and a J." />
+    <meta property="og:image:alt" content="Flipjury: two stars, seriously? A giant 2 above a giant 4½." />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="/flipjury/brand/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/flipjury/brand/favicon-32.png" sizes="32x32" type="image/png" />
+    <meta name="twitter:title" content="Flipjury — Two stars? Seriously?" />
+    <meta name="twitter:description" content="You finish a film, a game or an album and each of you scores it without seeing the other’s. Then you flip them, all at once. Free on iPhone." />
+    <meta name="twitter:image" content="https://caloto.dev/assets/flipjury/v1/og.jpg" />
+    <link rel="icon" href="/flipjury/brand/icon-180.png" />
     <link rel="apple-touch-icon" href="/flipjury/brand/icon-180.png" />
-    <link rel="stylesheet" href="/flipjury/flipjury.css" />
+    <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/flipjury/landing.css" />
+    <script src="/lang.js" defer></script>
+    <link rel="preload" href="/assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="apple-itunes-app" content="app-id=6851430697" />
+    <script src="/flipjury/landing.js" defer></script>
   </head>
   <body>
-    <main>
-      <p class="wordmark">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/flipjury/brand/symbol-dark.svg" />
-          <img src="/flipjury/brand/symbol.svg" alt="" width="24" height="32" />
-        </picture>
-        Flipjury
-      </p>
-      <h1 data-i18n="title">Rate it together. Blind.</h1>
-      <p class="lead" data-i18n="lead">
-        Finish a film, a game or an album with your people, and each of you gives a score. You only see the others'
-        scores once you've given yours.
-      </p>
-      <picture class="scores">
-        <source media="(prefers-color-scheme: dark)" srcset="/flipjury/brand/scores-dark.svg" />
-        <img src="/flipjury/brand/scores.svg" alt="Two scores on a display: an 8.5, and one that is still hidden." width="904" height="236" data-i18n-alt="scores" />
-      </picture>
-      <ul class="group">
-        <li>
-          <strong data-i18n="p1t">Blind scores</strong>
-          <span data-i18n="p1b">Nobody sees anyone's score until they've rated it themselves.</span>
-        </li>
-        <li>
-          <strong data-i18n="p2t">Everything you finish</strong>
-          <span data-i18n="p2b">Films and series, video games, albums, books and board games.</span>
-        </li>
-        <li>
-          <strong data-i18n="p3t">Your group, your scale</strong>
-          <span data-i18n="p3b">Just you, a couple or up to 20 friends. Each person picks 5 stars or 0–10.</span>
-        </li>
-        <li>
-          <strong data-i18n="p4t">Join with a link or a code</strong>
-          <span data-i18n="p4b">Share an invite link, or read the 8-letter code out loud.</span>
-        </li>
-      </ul>
-      <p class="note" data-i18n="soon">Coming soon to iPhone and Android.</p>
-      <footer>
-        <p data-i18n="who">Flipjury is developed and operated by Alfredo Caloto (caloto.dev), Spain.</p>
-        <p><a href="/flipjury/privacy/" data-i18n="privacy">Privacy</a> · <a href="/flipjury/support/" data-i18n="support">Support</a> · <a href="mailto:contact@caloto.dev">contact@caloto.dev</a> · <a href="/">caloto.dev</a></p>
-      </footer>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="/flipjury/" aria-label="Flipjury home"><img src="/flipjury/brand/symbol-plain.svg" alt="" width="30" height="40" />Flipjury</a>
+      <nav aria-label="Primary">
+        <a href="#how">How it goes</a>
+        <a href="#skins">Skins</a>
+        <a href="#price">Premium</a>
+      </nav>
+      <details class="lang"><summary aria-label="Language: English">EN</summary><ul><li><a href="/flipjury/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li><li><a href="/flipjury/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/flipjury/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/flipjury/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/flipjury/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/flipjury/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li></ul></details>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero__copy">
+          <h1>Two stars? Seriously?</h1>
+          <p>You finish a film and each of you scores it on your own phone, without seeing the other’s. Then you flip them, all at once. And the arguing begins.</p>
+          <div class="stores">
+              <a class="badge" href="https://apps.apple.com/app/id6851430697" aria-label="Download Flipjury on the App Store"><svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>Download on the</small>App Store</span></a>
+              <p class="later">The Android version is on its way.</p>
+            </div>
+        </div>
+
+        <div class="round" id="round" data-step="score">
+          <p class="round__title"><strong id="title">Nosferatu</strong> <span id="kind">Film</span></p>
+          <div class="seat seat--leo" id="leo">
+            <div class="seat__score" aria-hidden="true"><b></b><i></i></div>
+            <p class="seat__foot"><strong>Leo</strong> <span class="stars" aria-hidden="true"></span> <em id="phrase"></em></p>
+          </div>
+          <div class="seat seat--you" id="you">
+            <div class="seat__score" aria-hidden="true"><b></b><i></i></div>
+            <div class="seat__foot">
+              <strong>You</strong>
+              <span class="rate"><span class="stars" aria-hidden="true"></span><input type="range" id="score" min="1" max="10" step="1" value="9" aria-label="Your score, in stars" /></span>
+            </div>
+          </div>
+          <div class="round__foot">
+            <p id="verdict" aria-live="polite">Leo’s score is in, face down. Slide the stars to give yours.</p>
+            <button type="button" id="act" class="btn">Place it face down</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <article class="panel panel--bone">
+          <h2>Give your score blind</h2>
+          <p>Nobody sees yours before giving theirs. Five stars or 0 to 10: everyone uses their own scale.</p>
+          <div class="phone"><img src="/assets/flipjury/v1/vote.webp" alt="Scoring Nosferatu: a giant 4½ on an orange screen" width="720" height="1565" loading="lazy" /></div>
+        </article>
+        <article class="panel panel--ink">
+          <h2>Hidden until the end</h2>
+          <p>You flip them when everybody’s in. All the scores show at the same time.</p>
+          <div class="phone"><img src="/assets/flipjury/v1/covered.webp" alt="Four people have scored Nosferatu and every score is still covered by a photo" width="720" height="1565" loading="lazy" /></div>
+        </article>
+        <article class="panel panel--lilac">
+          <h2>Let the arguing begin</h2>
+          <p>One person to twenty, each in their own colour. Tell Leo he fell asleep: there’s a button for that.</p>
+          <div class="phone"><img src="/assets/flipjury/v1/group.webp" alt="Six scores for the same film, from 1½ to 5, side by side" width="720" height="1565" loading="lazy" /></div>
+        </article>
+      </section>
+
+      <section class="all">
+        <div class="all__copy">
+          <h2>Everything you finish</h2>
+          <ul>
+            <li>Films</li><li>Series</li><li>Video games</li><li>Albums</li><li>Books</li><li>Board games</li>
+          </ul>
+          <p>It all lands on your shelf, by date. One group with your partner, one with your friends, one just for you.</p>
+        </div>
+        <div class="phone"><img src="/assets/flipjury/v1/home.webp" alt="A group’s home: Modern Times waiting to be flipped, and December’s shelf below" width="720" height="1565" loading="lazy" /></div>
+      </section>
+
+      <section class="skins" id="skins">
+        <div class="skins__head">
+          <h2>Twelve skins. No two alike.</h2>
+          <p>Each one has its own way to score, hide and flip. Tap one to uncover it. In the app you can try them all before you pay.</p>
+          <button type="button" class="btn btn--bone" id="flipall" aria-pressed="false">Flip them all</button>
+        </div>
+        <ul id="wall">
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/vineta.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/vineta.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Comic strip</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/termica.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/termica.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Thermal</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/recreativa.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/recreativa.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Arcade</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/grada.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/grada.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>The stands</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/apagon.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/apagon.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Blackout</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/tambores.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/tambores.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Odometer</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/chapas.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/chapas.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Bottle caps</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/letra.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/letra.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Handwritten</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/teletexto.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/teletexto.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Teletext</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/faros.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/faros.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Headlights</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/onda.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/onda.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Shockwave</button></li>
+          <li><button type="button" class="skin" aria-pressed="false"><span class="skin__card"><img src="/assets/flipjury/v1/skins/simulador.covered.en.webp" alt="" width="520" height="1131" loading="lazy" /><img src="/assets/flipjury/v1/skins/simulador.open.en.webp" alt="" width="520" height="1131" loading="lazy" /></span>Simulator</button></li>
+        </ul>
+      </section>
+
+      <section class="pair">
+        <article class="panel panel--yellow">
+          <h2>How much do you agree?</h2>
+          <p>Score the same films apart, then uncover the result. The taste test is free.</p>
+          <div class="phone"><img src="/assets/flipjury/v1/agree.webp" alt="Taste test result: you and Leo agree on 86 percent" width="720" height="1565" loading="lazy" /></div>
+        </article>
+        <article class="panel panel--green">
+          <h2>What everybody rates</h2>
+          <p>Rankings from public groups, and what the rest of Flipjury gave each title.</p>
+          <div class="phone"><img src="/assets/flipjury/v1/rank.webp" alt="Ranking of films over the last 30 days, with Nosferatu first" width="720" height="1565" loading="lazy" /></div>
+        </article>
+      </section>
+
+      <section class="know wrap">
+        <h2>Before you invite anyone</h2>
+        <dl>
+          <div><dt>Your first score needs no account</dt><dd>To keep it and flip with your group, you’ll need one. Ages 16 and up.</dd></div>
+          <div><dt>New groups are public</dt><dd>If you create it, you can make it private. In a public group, uncovered scores are seen outside without your name, unless you want it there.</dd></div>
+          <div><dt>People join with an invite</dt><dd>Send a link, or read the 8-character code out loud.</dd></div>
+        </dl>
+        <a class="link" href="/flipjury/privacy/">Read the full privacy policy</a>
+      </section>
+
+      <section class="price wrap" id="price">
+        <h2>Free to argue. Premium to dress up.</h2>
+        <div class="plans">
+          <article class="plan">
+            <h3>Free</h3>
+            <p class="sum"><strong>€0</strong></p>
+            <ul><li>Groups, scores and shelf</li><li>The Scoreboard look, complete</li><li>Taste test and rankings</li><li>Shows ads</li></ul>
+          </article>
+          <article class="plan plan--one">
+            <h3>Premium for you</h3>
+            <p class="sum"><strong>€30</strong> <span>one time</span></p>
+            <p>Or €2.99 a month.</p>
+            <ul><li>The twelve skins</li><li>Stats and affinity</li><li>Every suggestion of what comes next</li><li>No ads</li></ul>
+          </article>
+          <article class="plan plan--two">
+            <h3>Premium for two</h3>
+            <p class="sum"><strong>€19.99</strong> <span>a year</span></p>
+            <p>First 7 days free. Or €50 one time.</p>
+            <ul><li>All of Premium</li><li>For you and another person in your groups</li></ul>
+          </article>
+        </div>
+        <p class="small">Prices in euros. The App Store shows the final price for your region.</p>
+      </section>
+
+      <section class="end" id="download">
+        <h2>What did you just finish?</h2>
+        <div class="stores">
+              <a class="badge" href="https://apps.apple.com/app/id6851430697" aria-label="Download Flipjury on the App Store"><svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small>Download on the</small>App Store</span></a>
+              <p class="later">The Android version is on its way.</p>
+            </div>
+      </section>
     </main>
-    <script>
-      (function () {
-        if (!/^es\b/i.test(navigator.language || "")) return;
-        var es = {
-          title: "Puntuad juntos. A ciegas.",
-          lead: "Acabáis una peli, un juego o un disco con los vuestros y cada uno pone su nota. Las notas de los demás solo se ven cuando has puesto la tuya.",
-          p1t: "Notas a ciegas",
-          p1b: "Nadie ve la nota de nadie hasta que ha puntuado.",
-          p2t: "Todo lo que termináis",
-          p2b: "Pelis y series, videojuegos, discos, libros y juegos de mesa.",
-          p3t: "Tu grupo, tu escala",
-          p3b: "Tú solo, en pareja o hasta 20 amigos. Cada uno elige 5 estrellas o de 0 a 10.",
-          p4t: "Entrad con un enlace o un código",
-          p4b: "Comparte un enlace de invitación o lee en voz alta el código de 8 letras.",
-          scores: "Dos notas en una pantalla: un 8,5 y otra sin destapar.",
-          soon: "Muy pronto en iPhone y Android.",
-          who: "Flipjury está desarrollada y gestionada por Alfredo Caloto (caloto.dev), España.",
-          privacy: "Privacidad",
-          support: "Soporte"
-        };
-        document.documentElement.lang = "es";
-        document.title = "Flipjury — Puntuad juntos, a ciegas";
-        document.querySelectorAll("[data-i18n]").forEach(function (el) {
-          var v = es[el.getAttribute("data-i18n")];
-          if (v) el.textContent = v;
-        });
-        document.querySelector('[data-i18n="privacy"]').href += "es/";
-        document.querySelector('[data-i18n="support"]').href += "es/";
-        document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
-          el.alt = es[el.getAttribute("data-i18n-alt")];
-        });
-      })();
+
+    <footer class="foot">
+      <p><a href="/flipjury/support/">Support</a> <a href="/flipjury/privacy/">Privacy</a> <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a> <a href="mailto:contact@caloto.dev">contact@caloto.dev</a> <a href="/">More from caloto.dev</a></p>
+      <p>© 2026 caloto.dev. Flipjury is developed and operated by Alfredo Caloto (caloto.dev), Spain.</p>
+    </footer>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Flipjury","applicationCategory":"EntertainmentApplication","operatingSystem":"iOS","author":{"@type":"Person","name":"Alfredo Caloto","url":"https://caloto.dev/"},"description":"You finish a film, a game or an album and each of you scores it without seeing the other’s. Then you flip them, all at once. Free on iPhone.","url":"https://caloto.dev/flipjury/","image":"https://caloto.dev/assets/flipjury/v1/og.jpg","downloadUrl":"https://apps.apple.com/app/id6851430697","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"Premium for one, one-time payment","price":"30.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Premium for two, yearly","price":"19.99","priceCurrency":"EUR"}],"inLanguage":"en"}
     </script>
   </body>
 </html>

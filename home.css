@@ -1,4 +1,5 @@
 /* caloto.dev home. Self-contained: does not use /styles.css. Black, white and the red of the signature. */
+@font-face { font-family: "Anybody"; src: url("/assets/fonts/anybody.woff2") format("woff2"); font-weight: 900; font-stretch: 50% 150%; font-display: swap; }
 @font-face { font-family: "Archivo"; src: url("/assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
 
 :root { --ink: #0a0a0b; --white: #fff; --red: #ee1c25; --grey: #a9a9ae; --rule: #303034; }
@@ -96,6 +97,9 @@ fieldset input:focus-visible + span { outline: 3px solid var(--red); outline-off
 .app--sf .btn { background: #d6b36a; border-color: #d6b36a; color: #021b17; border-radius: 12px; }
 .app--pk { background: linear-gradient(115deg, #5b21b6, #b91c66); }
 .app--pk h3 { font-family: "Unbounded", system-ui, sans-serif; font-weight: 900; letter-spacing: -.055em; }
+.app--fj { background: #ff4a1c; color: #14130f; }
+.app--fj h3 { font-family: "Anybody", Impact, sans-serif; font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: -.01em; }
+.app--fj .btn { background: #14130f; border-color: #14130f; color: #fff6e3; border-radius: 999px; }
 .app--pk .btn { background: #fff; border-color: #fff; color: #17132a; border-radius: 999px; }
 @font-face { font-family: "Playfair Display"; src: url("/assets/spendflex/fonts/playfair.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
 @font-face { font-family: "Unbounded"; src: url("/assets/fonts/unbounded.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
@@ -103,10 +107,6 @@ fieldset input:focus-visible + span { outline: 3px solid var(--red); outline-off
 .phone { flex: 0 1 290px; min-width: 0; align-self: flex-start; border-radius: 42px; overflow: hidden; border: 7px solid #000; box-shadow: 0 0 0 1.5px rgb(255 255 255 / .28), 0 30px 60px -20px rgb(0 0 0 / .6); margin-top: 70px; }
 .phone:first-child { margin-top: -90px; }
 .phone img { width: 100%; }
-.soon { display: flex; align-items: baseline; gap: .4rem 2rem; padding-block: 2rem; text-decoration: none; border-bottom: 1px solid var(--rule); }
-.soon strong { font-size: 1.6rem; font-weight: 800; letter-spacing: -.03em; }
-.soon span { color: #d6d6da; }
-.soon:hover strong { text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 6px; }
 
 /* Experience */
 .path { display: grid; grid-template-columns: 1fr 1.6fr; gap: 2rem clamp(2rem, 6vw, 6rem); padding-block: clamp(4rem, 9vw, 8rem); }
@@ -147,7 +147,6 @@ fieldset input:focus-visible + span { outline: 3px solid var(--red); outline-off
   .skills { grid-template-columns: minmax(0, 1fr); }
   .top nav { gap: 1.1rem; }
   .top__mail { display: none; }
-  .soon { flex-direction: column; }
   .path li { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

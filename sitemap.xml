@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://caloto.dev/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://caloto.dev/es/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/" />
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://caloto.dev/spendflex/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/spendflex/" />
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://caloto.dev/spendflex/es/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/spendflex/" />
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://caloto.dev/spendflex/pt/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/spendflex/" />
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://caloto.dev/spendflex/fr/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/spendflex/" />
@@ -64,13 +64,13 @@
   </url>
   <url>
     <loc>https://caloto.dev/spendflex/presskit/</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://caloto.dev/partykit/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/partykit/" />
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://caloto.dev/partykit/es/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/partykit/" />
@@ -160,9 +160,81 @@
   </url>
   <url>
     <loc>https://caloto.dev/flipjury/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/flipjury/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://caloto.dev/flipjury/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://caloto.dev/flipjury/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://caloto.dev/flipjury/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://caloto.dev/flipjury/it/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caloto.dev/flipjury/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caloto.dev/flipjury/" />
+  </url>
+  <url>
+    <loc>https://caloto.dev/flipjury/es/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/flipjury/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://caloto.dev/flipjury/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://caloto.dev/flipjury/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://caloto.dev/flipjury/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://caloto.dev/flipjury/it/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caloto.dev/flipjury/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caloto.dev/flipjury/" />
+  </url>
+  <url>
+    <loc>https://caloto.dev/flipjury/fr/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/flipjury/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://caloto.dev/flipjury/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://caloto.dev/flipjury/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://caloto.dev/flipjury/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://caloto.dev/flipjury/it/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caloto.dev/flipjury/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caloto.dev/flipjury/" />
+  </url>
+  <url>
+    <loc>https://caloto.dev/flipjury/de/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/flipjury/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://caloto.dev/flipjury/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://caloto.dev/flipjury/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://caloto.dev/flipjury/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://caloto.dev/flipjury/it/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caloto.dev/flipjury/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caloto.dev/flipjury/" />
+  </url>
+  <url>
+    <loc>https://caloto.dev/flipjury/it/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/flipjury/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://caloto.dev/flipjury/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://caloto.dev/flipjury/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://caloto.dev/flipjury/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://caloto.dev/flipjury/it/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caloto.dev/flipjury/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caloto.dev/flipjury/" />
+  </url>
+  <url>
+    <loc>https://caloto.dev/flipjury/pt/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caloto.dev/flipjury/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://caloto.dev/flipjury/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://caloto.dev/flipjury/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://caloto.dev/flipjury/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://caloto.dev/flipjury/it/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caloto.dev/flipjury/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caloto.dev/flipjury/" />
   </url>
   <url>
     <loc>https://caloto.dev/flipjury/privacy/</loc>

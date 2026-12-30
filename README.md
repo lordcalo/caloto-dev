@@ -13,10 +13,18 @@ Web estatica para publicar `caloto.dev` gratis en Cloudflare Pages.
 - `/spendflex/support/`
 - `/spendflex/privacy/`
 - `/spendflex/terms/`
-- `/flipjury/` (pre-launch page, EN/ES)
+- `/es/`, `/partykit/es/`, `/spendflex/{es,pt,fr}/`, `/flipjury/{es,fr,de,it,pt}/`: the same pages in other languages
+- `/flipjury/`
 - `/flipjury/privacy/` and `/flipjury/support/` (EN; ES in `es/`; `support` is also where Google Play sends whoever wants their account deleted)
 - `/flipjury/join/<CODE>` (group invite page; `_redirects` rewrites every code to `/flipjury/join/`, noindex in `_headers`)
 - `/.well-known/apple-app-site-association` (iOS universal links for Flipjury invites; served as JSON by `_headers`). `assetlinks.json` is the same for Android, with the fingerprint of Play's signing key
+
+## Editar las portadas
+
+La principal, PartyKit, SpendFlex y Flipjury se generan en todos sus idiomas. No edites su `index.html`: cambia `tools/site/*.html`
+(texto en ingles) y `tools/site/i18n.py` (traducciones) y ejecuta `python3 tools/site/build.py`. Si falta una traduccion, se para y la
+nombra. Solo la direccion en ingles elige idioma: primero lo que haya elegido la persona, despues su navegador.
+Cuando Flipjury este en Google Play: anade `flipjury` a `PLAY_STORE` en `build.py` y cambia `join/index.html`.
 
 ## Desarrollo local
 

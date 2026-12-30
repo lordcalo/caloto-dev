@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Join a group on Flipjury</title>
     <meta name="robots" content="noindex" />
+    <meta name="apple-itunes-app" content="app-id=6851430697" />
     <meta name="theme-color" content="#FF4A1C" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#14130F" media="(prefers-color-scheme: dark)" />
     <meta name="description" content="You've been invited to a group on Flipjury." />
@@ -38,10 +39,8 @@
           <span class="code" id="code"></span>
         </div>
         <a class="button" id="open" href="/flipjury/" data-i18n="open">Open in Flipjury</a>
-        <p class="note" data-i18n="noApp">
-          Don't have the app yet? Flipjury is coming soon to iPhone and Android. Once it's installed, open this link
-          again or type the code in Join with a code. Invites last 7 days.
-        </p>
+        <a class="button button--quiet" href="https://apps.apple.com/app/id6851430697" data-i18n="get">Get it for iPhone</a>
+        <p class="note" data-i18n="noApp">Don't have the app yet? Get it free, then open this link again or type the code in Join with a code. The Android version is on its way. Invites last 7 days.</p>
       </section>
 
       <section id="invalid" hidden>
@@ -79,20 +78,85 @@
           document.getElementById("invalid").hidden = false;
         }
 
-        if (!/^es\b/i.test(navigator.language || "")) return;
-        var es = {
-          title: "Te han invitado a un grupo",
-          lead: "Abre la invitación en la app de Flipjury para ver el grupo y unirte.",
-          codeLabel: "Código de invitación",
-          open: "Abrir en Flipjury",
-          noApp: "¿Aún no tienes la app? Flipjury llega muy pronto a iPhone y Android. Cuando la tengas, vuelve a abrir este enlace o escribe el código en Unirse con un código. Las invitaciones duran 7 días.",
-          badTitle: "Este enlace de invitación no funciona",
-          badLead: "El código del enlace está incompleto o mal escrito. Pide un enlace nuevo a quien te invitó, o escribe el código en la app.",
-          about: "¿Qué es Flipjury?",
-          who: "Flipjury está desarrollada y gestionada por Alfredo Caloto (caloto.dev), España."
+        var all = {
+          "es": {
+            "title": "Te han invitado a un grupo",
+            "lead": "Abre la invitación en la app de Flipjury para ver el grupo y unirte.",
+            "codeLabel": "Código de invitación",
+            "open": "Abrir en Flipjury",
+            "get": "Descargar para iPhone",
+            "noApp": "¿Aún no tienes la app? Descárgala gratis y vuelve a abrir este enlace, o escribe el código en Unirse con un código. La versión para Android está en camino. Las invitaciones duran 7 días.",
+            "badTitle": "Este enlace de invitación no funciona",
+            "badLead": "El código del enlace está incompleto o mal escrito. Pide un enlace nuevo a quien te invitó, o escribe el código en la app.",
+            "about": "¿Qué es Flipjury?",
+            "who": "Flipjury está desarrollada y gestionada por Alfredo Caloto (caloto.dev), España.",
+            "doc": "Únete a un grupo en Flipjury"
+          },
+          "fr": {
+            "title": "On vous invite dans un groupe",
+            "lead": "Ouvrez l’invitation dans l’app Flipjury pour voir le groupe et le rejoindre.",
+            "codeLabel": "Code d’invitation",
+            "open": "Ouvrir dans Flipjury",
+            "get": "Télécharger pour iPhone",
+            "noApp": "Pas encore l’app ? Téléchargez-la gratuitement, puis rouvrez ce lien ou saisissez le code dans l’app. La version Android arrive. Les invitations durent 7 jours.",
+            "badTitle": "Ce lien d’invitation ne fonctionne pas",
+            "badLead": "Le code du lien est incomplet ou mal saisi. Demandez un nouveau lien à la personne qui vous a invité, ou saisissez le code dans l’app.",
+            "about": "C’est quoi, Flipjury ?",
+            "who": "Flipjury est développé et exploité par Alfredo Caloto (caloto.dev), Espagne.",
+            "doc": "Rejoindre un groupe sur Flipjury"
+          },
+          "de": {
+            "title": "Du bist in eine Gruppe eingeladen",
+            "lead": "Öffne die Einladung in der Flipjury-App, um die Gruppe zu sehen und beizutreten.",
+            "codeLabel": "Einladungscode",
+            "open": "In Flipjury öffnen",
+            "get": "Fürs iPhone laden",
+            "noApp": "Noch keine App? Lade sie gratis und öffne diesen Link noch einmal, oder gib den Code in der App ein. Die Android-Version ist unterwegs. Einladungen gelten 7 Tage.",
+            "badTitle": "Dieser Einladungslink funktioniert nicht",
+            "badLead": "Der Code im Link ist unvollständig oder falsch. Bitte um einen neuen Link oder gib den Code in der App ein.",
+            "about": "Was ist Flipjury?",
+            "who": "Flipjury wird von Alfredo Caloto (caloto.dev), Spanien, entwickelt und betrieben.",
+            "doc": "Einer Gruppe auf Flipjury beitreten"
+          },
+          "it": {
+            "title": "Ti hanno invitato in un gruppo",
+            "lead": "Apri l’invito nell’app Flipjury per vedere il gruppo ed entrare.",
+            "codeLabel": "Codice di invito",
+            "open": "Apri in Flipjury",
+            "get": "Scarica per iPhone",
+            "noApp": "Non hai ancora l’app? Scaricala gratis e riapri questo link, oppure scrivi il codice nell’app. La versione Android è in arrivo. Gli inviti durano 7 giorni.",
+            "badTitle": "Questo link di invito non funziona",
+            "badLead": "Il codice nel link è incompleto o sbagliato. Chiedi un nuovo link a chi ti ha invitato, oppure scrivi il codice nell’app.",
+            "about": "Cos’è Flipjury?",
+            "who": "Flipjury è sviluppata e gestita da Alfredo Caloto (caloto.dev), Spagna.",
+            "doc": "Entra in un gruppo su Flipjury"
+          },
+          "pt": {
+            "title": "Convidaram você para um grupo",
+            "lead": "Abra o convite no app Flipjury para ver o grupo e entrar.",
+            "codeLabel": "Código do convite",
+            "open": "Abrir no Flipjury",
+            "get": "Baixar para iPhone",
+            "noApp": "Ainda não tem o app? Baixe grátis e abra este link de novo, ou digite o código no app. A versão para Android está a caminho. Os convites valem por 7 dias.",
+            "badTitle": "Este link de convite não funciona",
+            "badLead": "O código do link está incompleto ou errado. Peça um novo link a quem convidou você, ou digite o código no app.",
+            "about": "O que é o Flipjury?",
+            "who": "O Flipjury é desenvolvido e operado por Alfredo Caloto (caloto.dev), Espanha.",
+            "doc": "Entre em um grupo no Flipjury"
+          }
         };
-        document.documentElement.lang = "es";
-        document.title = "Únete a un grupo en Flipjury";
+        var asked = [], lang = "en";
+        try { asked.push(localStorage.getItem("lang")); } catch (e) {}
+        asked = asked.concat(navigator.languages || [navigator.language]);
+        for (var i = 0; i < asked.length; i++) {
+          var l = (asked[i] || "").slice(0, 2).toLowerCase();
+          if (l === "en" || all[l]) { lang = l; break; }
+        }
+        if (lang === "en") return;
+        var es = all[lang];
+        document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
+        document.title = es.doc;
+        document.querySelectorAll('a[href="/flipjury/"]').forEach(function (a) { a.href = "/flipjury/" + lang + "/"; });
         document.querySelectorAll("[data-i18n]").forEach(function (el) {
           var v = es[el.getAttribute("data-i18n")];
           if (v) el.textContent = v;
