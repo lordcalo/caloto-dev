@@ -26,6 +26,11 @@ La principal, PartyKit, SpendFlex y Flipjury se generan en todos sus idiomas. No
 nombra. Solo la direccion en ingles elige idioma: primero lo que haya elegido la persona, despues su navegador.
 Cuando Flipjury este en Google Play: anade `flipjury` a `PLAY_STORE` en `build.py` y cambia `join/index.html`.
 
+## Publicar
+
+Cada push a `main` se publica solo: Cloudflare Pages esta conectado a este repositorio. No hace falta `wrangler pages deploy`.
+`_redirects` manda a la portada `/tools/*` y `/README.md`, que tambien se suben.
+
 ## Desarrollo local
 
 Puedes abrir `index.html` directamente en el navegador o servir la carpeta con:

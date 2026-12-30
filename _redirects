@@ -2,3 +2,5 @@
 /privacy/  /partykit/privacy/  302
 /flipjury/join/:code  /flipjury/join/  200
 /flipjury/join/:code/ /flipjury/join/  200
+/tools/*  /  302
+/README.md  /  302
