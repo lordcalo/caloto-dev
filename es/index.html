@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alfredo Caloto — Solution Architect y Tech Lead</title>
+    <meta name="description" content="Solution Architect y Tech Lead de plataformas de pago: marketplaces con Adyen y Mirakl, arquitectura certificada por Stripe y backend en AWS. Creador de SpendFlex y PartyKit." />
+    <link rel="canonical" href="https://caloto.dev/es/" />
+    <link rel="alternate" hreflang="en" href="https://caloto.dev/" />
+    <link rel="alternate" hreflang="es" href="https://caloto.dev/es/" />
+    <link rel="alternate" hreflang="x-default" href="https://caloto.dev/" />
+    <meta name="theme-color" content="#0A0A0B" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="caloto.dev" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="Alfredo Caloto — Solution Architect y Tech Lead" />
+    <meta property="og:description" content="Solution Architect y Tech Lead de plataformas de pago: marketplaces con Adyen y Mirakl, arquitectura certificada por Stripe y backend en AWS. Creador de SpendFlex y PartyKit." />
+    <meta property="og:url" content="https://caloto.dev/es/" />
+    <meta property="og:image" content="https://caloto.dev/assets/brand/og-home-es.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Firma de A. Caloto en blanco con un trazo rojo sobre negro." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Alfredo Caloto — Solution Architect y Tech Lead" />
+    <meta name="twitter:description" content="Solution Architect y Tech Lead de plataformas de pago: marketplaces con Adyen y Mirakl, arquitectura certificada por Stripe y backend en AWS. Creador de SpendFlex y PartyKit." />
+    <meta name="twitter:image" content="https://caloto.dev/assets/brand/og-home-es.jpg" />
+    <link rel="icon" href="/assets/brand/acaloto-192.png" />
+    <link rel="apple-touch-icon" href="/assets/brand/acaloto-192.png" />
+    <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/home.css" />
+    <script src="/lang.js" defer></script>
+    <link rel="preload" href="/assets/brand/signature.webp" as="image" fetchpriority="high" />
+    <script src="/home.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <header class="top wrap">
+      <nav aria-label="Principal">
+        <a href="#work">Trabajo</a>
+        <a href="#apps">Apps</a>
+        <a href="#path">Trayectoria</a>
+      </nav>
+      <a class="top__mail" href="mailto:contact@caloto.dev">contact@caloto.dev</a>
+      <details class="lang"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es" aria-current="page">Español</a></li></ul></details>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap">
+        <img class="hero__sig" src="/assets/brand/signature.webp" alt="A. Caloto" width="900" height="470" fetchpriority="high" />
+        <div class="hero__copy">
+          <h1>Construyo los sistemas que mueven el dinero de los demás.</h1>
+          <div>
+            <p>Soy Alfredo Caloto, Solution Architect y Tech Lead de plataformas donde los pagos son críticos. Lidero integraciones de marketplaces con Adyen y Mirakl en Seidor, tengo tres certificaciones de arquitecto de Stripe y hago mis propias apps.</p>
+            <div class="actions">
+              <a class="btn btn--red" href="mailto:contact@caloto.dev">Trabaja conmigo</a>
+              <a class="btn" href="/assets/brand/alfredo-caloto-cv.pdf">Descargar CV</a>
+              <a class="btn" href="https://www.linkedin.com/in/alfredocaloto/">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="split" id="work">
+        <div class="wrap">
+          <div class="split__head">
+            <h2>Entra un pago. Cobran todos. No falta nada.</h2>
+            <p>Este es el problema con el que trabajo cada día: alguien paga una vez y el dinero tiene que llegar a varios vendedores, al marketplace y al procesador, céntimo a céntimo. Cambia el pedido y mira cómo cuadra.</p>
+          </div>
+          <div class="flow" id="flow">
+            <div class="flow__controls">
+              <label>Total del pedido <output id="oTotal">180,00 €</output><input type="range" id="total" min="40" max="500" step="0.01" value="180" /></label>
+              <label>Comisión del marketplace <output id="oRate">12 %</output><input type="range" id="rate" min="8" max="25" step="1" value="12" /></label>
+              <fieldset><legend>Vendedores en la cesta</legend>
+                <label><input type="radio" name="sellers" value="1" /><span>1</span></label>
+                <label><input type="radio" name="sellers" value="2" /><span>2</span></label>
+                <label><input type="radio" name="sellers" value="3" checked /><span>3</span></label>
+              </fieldset>
+              <button type="button" class="btn btn--ink" id="refund" aria-pressed="false">Reembolsar a un vendedor</button>
+            </div>
+            <div class="flow__map">
+              <div class="flow__in"><span>El cliente paga</span><strong id="inAmt">180,00 €</strong></div>
+              <svg id="ribbons" viewBox="0 0 100 420" preserveAspectRatio="none" aria-hidden="true"></svg>
+              <ul class="flow__out" id="outs"></ul>
+            </div>
+            <p class="flow__sum" id="sum" aria-live="polite"></p>
+          </div>
+          <p class="split__note">Ejemplo simplificado. Para la comisión de procesamiento se supone un 1,4 % + 0,25 €.</p>
+
+          <div class="skills">
+            <div><h3>Pagos en marketplaces</h3><p>Responsable técnico de un conector entre Adyen y Mirakl que mantiene sincronizados vendedores, pagos, comisiones, facturas y datos financieros.</p></div>
+            <div><h3>Arquitectura Stripe</h3><p>Certificado como Associate, Implementation y Billing Architect. Ayudo a empresas a diseñar y poner en marcha sus integraciones con Stripe.</p></div>
+            <div><h3>Backend y nube</h3><p>Servicios orientados a eventos en Node.js, Java y Python sobre AWS Lambda, SQS y PostgreSQL, pensados para grandes volúmenes de datos financieros.</p></div>
+            <div><h3>Equipos y clientes</h3><p>Decisiones de arquitectura, propuestas técnicas y RFC para nuevos clientes, y la coordinación necesaria para entregarlos.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="apps" id="apps">
+        <h2 class="wrap">Fuera de horas, hago apps.</h2>
+        <article class="app app--sf">
+          <div class="wrap">
+            <div class="app__copy">
+              <h3>SpendFlex</h3>
+              <p>Un control de gastos privado. Sin cuenta, sin conectar el banco y sin anuncios. Premium se paga una vez y es tuyo.</p>
+              <div class="actions">
+                <a class="btn" href="/spendflex/es/">Ver SpendFlex</a>
+                <a class="link" href="https://apps.apple.com/app/id6771418134">App Store</a>
+                <a class="link" href="https://play.google.com/store/apps/details?id=dev.caloto.spendflex">Google Play</a>
+              </div>
+            </div>
+            <div class="app__phones">
+              <div class="phone"><img src="/assets/spendflex/v3/es/transactions.webp" alt="Lista de transacciones de SpendFlex" width="720" height="1565" loading="lazy" /></div>
+              <div class="phone"><img src="/assets/spendflex/v3/es/home.webp" alt="Pantalla de inicio de SpendFlex con el presupuesto del mes y un gráfico de gastos" width="720" height="1565" loading="lazy" /></div>
+            </div>
+          </div>
+        </article>
+        <article class="app app--pk">
+          <div class="wrap">
+            <div class="app__copy">
+              <h3>PartyKit</h3>
+              <p>18 juegos de fiesta en un solo móvil. Impostor, Mafia, Sintonía, Trivia y más, todo sin conexión.</p>
+              <div class="actions">
+                <a class="btn" href="/partykit/es/">Jugar con PartyKit</a>
+                <a class="link" href="https://apps.apple.com/app/id6769780008">App Store</a>
+                <a class="link" href="https://play.google.com/store/apps/details?id=dev.caloto.partykit">Google Play</a>
+              </div>
+            </div>
+            <div class="app__phones">
+              <div class="phone"><img src="/assets/partykit/v2/es/spectrum.webp" alt="Sintonía, un juego de PartyKit, con la aguja en el centro de la diana" width="720" height="1565" loading="lazy" /></div>
+              <div class="phone"><img src="/assets/partykit/v2/es/home.webp" alt="Pantalla de inicio de PartyKit con las tarjetas de colores de los juegos" width="720" height="1565" loading="lazy" /></div>
+            </div>
+          </div>
+        </article>
+        <a class="soon wrap" href="/flipjury/"><strong>Flipjury</strong><span>Puntúa pelis, juegos y discos con tus amigos, a ciegas. Muy pronto en iPhone y Android.</span></a>
+      </section>
+
+      <section class="path wrap" id="path">
+        <h2>Cómo he llegado aquí</h2>
+        <ol>
+          <li><time>Desde 2025</time><div><h3>Tech Lead, plataforma de pagos para marketplaces</h3><p>Seidor. Arquitectura, fiabilidad y coordinación del equipo del conector entre Adyen y Mirakl.</p></div></li>
+          <li><time>2024 a 2025</time><div><h3>Senior Backend Engineer, plataforma de integración con Adyen</h3><p>Seidor. Servicios centrales y procesos asíncronos para pagos, comisiones y facturas.</p></div></li>
+          <li><time>2023 a 2024</time><div><h3>Senior Backend Engineer, SAP Commerce</h3><p>Seidor. Flujos de compra y financiación para un marketplace de vehículos.</p></div></li>
+          <li><time>2022 a 2023</time><div><h3>Backend Developer, integraciones de marketplaces</h3><p>Seidor. Servicios serverless que conectan Mirakl con sistemas empresariales.</p></div></li>
+          <li><time>2021 a 2022</time><div><h3>Software Engineer</h3><p>Capgemini, para Inditex. Migración de un sistema de almacén de monolito a microservicios con Java, Kafka y MongoDB.</p></div></li>
+          <li><time>Estudios</time><div><h3>Grado en Ingeniería Informática</h3><p>Universidad de Oviedo.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="end" id="contact">
+        <div class="wrap">
+          <h2>¿Tienes un flujo de pagos que no puede fallar?</h2>
+          <a class="end__mail" href="mailto:contact@caloto.dev">contact@caloto.dev</a>
+          <p>Vivo en Asturias. Trabajo en español y en inglés.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot wrap">
+      <nav aria-label="Pie de página">
+        <a href="/spendflex/es/">SpendFlex</a>
+        <a href="/partykit/es/">PartyKit</a>
+        <a href="/flipjury/">Flipjury</a>
+        <a href="https://www.linkedin.com/in/alfredocaloto/">LinkedIn</a>
+      </nav>
+      <nav aria-label="Legal">
+        <span>SpendFlex</span><a href="/spendflex/privacy/es/">Privacidad</a><a href="/spendflex/terms/">Términos</a><a href="/spendflex/support/es/">Soporte</a>
+        <span>PartyKit</span><a href="/partykit/privacy/">Privacidad</a><a href="/partykit/terms/">Términos</a><a href="/partykit/support/">Soporte</a>
+      </nav>
+      <p>© 2026 Alfredo Caloto</p>
+    </footer>
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"WebSite","name":"caloto.dev","url":"https://caloto.dev/","author":{"@type":"Person","name":"Alfredo Caloto"}}
+    </script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person","name":"Alfredo Caloto","url":"https://caloto.dev/","jobTitle":"Solution Architect & Tech Lead","email":"mailto:contact@caloto.dev","sameAs":["https://www.linkedin.com/in/alfredocaloto/"],"worksFor":{"@type":"Organization","name":"Seidor"},"address":{"@type":"PostalAddress","addressRegion":"Asturias","addressCountry":"ES"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Oviedo"},"knowsLanguage":["Spanish","English"],"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Stripe Certified Associate Architect"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Stripe Certified Professional Implementation Architect"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Stripe Certified Professional Billing Architect"}],"knowsAbout":["Marketplace payments","Adyen","Mirakl","Stripe","AWS","Backend architecture","Java","Node.js","Python"]}
+    </script>
+  </body>
+</html>

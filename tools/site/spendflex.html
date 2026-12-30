@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {{HEAD}}
+    <link rel="preload" href="/assets/spendflex/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="/spendflex/landing.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="deep">
+      <header class="top wrap">
+        <a class="brand" href="/spendflex/" aria-label="SpendFlex home"><img src="/assets/spendflex/v3/mark.webp" alt="" width="42" height="42" />SpendFlex</a>
+        <nav aria-label="Primary">
+          <a href="#privacy">Privacy</a>
+          <a href="#inside">Inside the app</a>
+          <a href="#price">Price</a>
+          <a href="/spendflex/support/">Support</a>
+        </nav>
+        {{LANG}}
+      <a class="btn btn--small" href="#download">Get the app</a>
+      </header>
+
+      <main id="main">
+        <section class="hero wrap">
+          <div class="hero__copy">
+            <h1>Your money is nobody’s business but yours.</h1>
+            <p>SpendFlex is a private expense tracker and budget planner. No account, no bank connection, no ads. You write down what you spend, and it shows you where you stand.</p>
+            {{STORES}}
+          </div>
+
+          <div class="demo" id="demo">
+            <div class="demo__top">
+              <div><span>Left this month</span><strong id="left">$2,242.64</strong></div>
+              <p id="spent">$357.36 of $2,600.00</p>
+              <div class="bar"><i id="bar" style="width:13.7%"></i></div>
+            </div>
+            <div class="demo__mid">
+              <div class="donut">
+                <svg viewBox="0 0 200 200" id="donut" role="img" aria-label="Spending by category"></svg>
+                <p><strong id="total">$357.36</strong><span>this month</span></p>
+              </div>
+              <ul id="cats" class="cats"></ul>
+            </div>
+            <form id="entry" class="entry">
+              <label for="phrase">Type an expense like a message</label>
+              <div><input id="phrase" name="phrase" autocomplete="off" maxlength="60" placeholder="coffee 3.50 yesterday" enterkeyhint="done" /><button type="submit">Save</button></div>
+              <p id="said" aria-live="polite">Try it: <button type="button" data-try="coffee 3.50 yesterday">coffee 3.50 yesterday</button> <button type="button" data-try="cinema 24">cinema 24</button> <button type="button" data-try="taxi 18.20">taxi 18.20</button></p>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <section class="privacy wrap" id="privacy">
+      <div class="privacy__head">
+        <h2>Here is what leaves your phone.</h2>
+        <p>This usually sits deep in a policy. We put it on the front page because the list is short. SpendFlex has no server, so there is nowhere for us to keep your spending.</p>
+      </div>
+      <dl class="where">
+        <div><dt>Your expenses, income and budgets</dt><dd><b>Stay on your phone</b>The only copies are ones you control: a file you export, your phone’s own backup, or the Vault below.</dd></div>
+        <div><dt>Receipt photos</dt><dd><b>Read on your phone</b>With Apple Vision on iPhone and Google ML Kit on Android. ML Kit sends Google diagnostics, never your images or text.</dd></div>
+        <div><dt>Currency conversion</dt><dd><b>Sends currency codes only</b>We look up a rate, not what you bought.</dd></div>
+        <div><dt>Buying Premium</dt><dd><b>Sends the purchase only</b>It goes through Apple or Google, and RevenueCat. None of them receive your expenses.</dd></div>
+        <div><dt>The Vault, if you turn it on</dt><dd><b>Goes to your own iCloud Drive</b>An encrypted copy, opened with a recovery code only you hold. iPhone only, with Premium.</dd></div>
+        <div><dt>Writing to support</dt><dd><b>Sends the email you write</b>It opens in your own mail app, and you decide what goes in it.</dd></div>
+      </dl>
+      <p class="privacy__more"><a href="/spendflex/privacy/">Read the full privacy policy</a></p>
+    </section>
+
+    <section class="inside" id="inside">
+      <div class="wrap inside__grid">
+        <div class="inside__list">
+          <h2>Quick to fill in. Clear when you look.</h2>
+          <article class="feat" data-shot="0">
+            <h3>Log it before you forget it</h3>
+            <p>Type a phrase, tap a shortcut on the app icon, or use the big plus button. SpendFlex learns your usual categories, so most entries take one line.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/quickadd.webp" alt="Quick add reading “coffee 3.50 yesterday” as a $3.50 Food expense dated Wednesday" width="720" height="1565" loading="lazy" /></div>
+          </article>
+          <article class="feat" data-shot="1">
+            <h3>Budgets that follow your payday</h3>
+            <p>Monthly, weekly, every two weeks or twice a month. Bonus months and pay that never lands on the 1st are fine too.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/cycle.webp" alt="Budget cycle settings: monthly, twice a month, weekly or every two weeks" width="720" height="1565" loading="lazy" /></div>
+          </article>
+          <article class="feat" data-shot="2">
+            <h3>Installments and 76 currencies</h3>
+            <p>Buy a laptop in twelve parts and each one appears on its date. Pay in euros on holiday and still see the total in your own currency.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/transactions.webp" alt="Transactions list with a cinema ticket paid in euros and a laptop marked installment 3 of 12" width="720" height="1565" loading="lazy" /></div>
+          </article>
+          <article class="feat" data-shot="3">
+            <h3>Scan the receipt <i>Premium</i></h3>
+            <p>Point the camera and the total, date and shop fill themselves in. The photo can go into your PDF report later.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/scan.webp" alt="New expense filled from a scanned receipt: $19.47 at Corner Market" width="720" height="1565" loading="lazy" /></div>
+          </article>
+          <article class="feat" data-shot="4">
+            <h3>Notice the drift early <i>Premium</i></h3>
+            <p>Insights compare this month with your usual pace, flag subscriptions that went up, and tell you what is left per day.</p>
+            <div class="phone"><img src="/assets/spendflex/v3/insights.webp" alt="Spending Insights: monthly health, a warning that Bills are running 68% above usual, and an under-budget streak" width="720" height="1565" loading="lazy" /></div>
+          </article>
+        </div>
+        <div class="inside__stage" aria-hidden="true">
+          <div class="phone" id="stage">
+            <img class="on" src="/assets/spendflex/v3/quickadd.webp" alt="" width="720" height="1565" loading="lazy" />
+            <img src="/assets/spendflex/v3/cycle.webp" alt="" width="720" height="1565" loading="lazy" />
+            <img src="/assets/spendflex/v3/transactions.webp" alt="" width="720" height="1565" loading="lazy" />
+            <img src="/assets/spendflex/v3/scan.webp" alt="" width="720" height="1565" loading="lazy" />
+            <img src="/assets/spendflex/v3/insights.webp" alt="" width="720" height="1565" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="price" id="price">
+      <div class="wrap">
+        <h2>Pay once. Keep it.</h2>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="plan__price">€0</p>
+            <p>Enough for everyday tracking, for as long as you like.</p>
+            <ul>
+              <li>50 expenses a month</li>
+              <li>A budget with flexible cycles</li>
+              <li>Debt payoff plan with your debt-free date</li>
+              <li>Shared expenses and savings challenges</li>
+              <li>3 recurring charges, 3 installment plans, 1 goal</li>
+              <li>App lock, and restoring from a backup file</li>
+            </ul>
+          </div>
+          <div class="plan plan--gold">
+            <h3>Premium</h3>
+            <p class="plan__price">€25 <span>one time</span></p>
+            <p>Yours for good. Or €2.99 a month if you prefer to try it first.</p>
+            <ul>
+              <li>Unlimited expenses, goals and accounts</li>
+              <li>Home screen widgets</li>
+              <li>Receipt scanning and photos</li>
+              <li>Insights, daily budget and category limits</li>
+              <li>PDF, CSV and Excel reports</li>
+              <li>Automatic backups, and the Vault on iPhone</li>
+            </ul>
+          </div>
+        </div>
+        <p class="price__note">Prices in euros. The app shows the final price for your region.</p>
+      </div>
+    </section>
+
+    <section class="cta deep" id="download">
+      <div class="wrap">
+        <h2>Start with today’s coffee.</h2>
+        {{STORES}}
+        <p>In English, Spanish, Portuguese and French.</p>
+      </div>
+    </section>
+
+    <footer class="foot deep">
+      <div class="wrap">
+        <nav aria-label="Footer">
+          <a href="/spendflex/support/">Support</a>
+          <a href="/spendflex/terms/">Terms</a>
+          <a href="/spendflex/privacy/">Privacy</a>
+          <a href="mailto:contact@caloto.dev">contact@caloto.dev</a>
+          <a href="/">More from caloto.dev</a>
+        </nav>
+        <p>© 2026 caloto.dev. SpendFlex is a budgeting and expense-tracking tool developed and operated by Alfredo Caloto (caloto.dev), Spain. It is not a bank, payment or investment service. Contact: <a href="mailto:contact@caloto.dev">contact@caloto.dev</a>.</p>
+      </div>
+    </footer>
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpendFlex","applicationCategory":"FinanceApplication","operatingSystem":"iOS, Android","author":{"@type":"Person","name":"Alfredo Caloto","url":"https://caloto.dev/"},"description":"Private expense tracker and budget planner for iPhone and Android, with no account, no bank connection and no ads.","url":"https://caloto.dev/spendflex/","image":"https://caloto.dev/assets/spendflex/v3/og.jpg","downloadUrl":["https://apps.apple.com/app/id6771418134","https://play.google.com/store/apps/details?id=dev.caloto.spendflex"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"Premium, one-time payment","price":"25.00","priceCurrency":"EUR"}]}
+    </script>
+  </body>
+</html>

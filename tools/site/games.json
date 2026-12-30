@@ -1,0 +1,374 @@
+[
+ {
+  "key": "spectrum",
+  "color": "#4F46E5",
+  "emoji": "📡",
+  "min": 2,
+  "max": 16,
+  "minutes": 20,
+  "new": true,
+  "tags": [
+   "teams",
+   "couples",
+   "brainy"
+  ],
+  "name": {
+   "en": "Tune In",
+   "es": "Sintonía"
+  },
+  "tagline": {
+   "en": "Are you on the same wavelength?",
+   "es": "¿Estáis en la misma onda?"
+  }
+ },
+ {
+  "key": "mafia",
+  "color": "#475569",
+  "emoji": "🌙",
+  "min": 5,
+  "max": 16,
+  "minutes": 30,
+  "new": true,
+  "tags": [
+   "bluff"
+  ],
+  "name": {
+   "en": "Mafia",
+   "es": "Mafia"
+  },
+  "tagline": {
+   "en": "The village sleeps… someone doesn't",
+   "es": "El pueblo duerme… alguien no"
+  }
+ },
+ {
+  "key": "blindstory",
+  "color": "#F59E0B",
+  "emoji": "📖",
+  "min": 2,
+  "max": 8,
+  "minutes": 15,
+  "new": true,
+  "tags": [
+   "creative",
+   "chill"
+  ],
+  "name": {
+   "en": "Blind Story",
+   "es": "Relato a ciegas"
+  },
+  "tagline": {
+   "en": "Only the last line survives",
+   "es": "Solo sobrevive la última frase"
+  }
+ },
+ {
+  "key": "confidence",
+  "color": "#0891B2",
+  "emoji": "🎯",
+  "min": 2,
+  "max": 8,
+  "minutes": 15,
+  "new": true,
+  "tags": [
+   "brainy",
+   "couples"
+  ],
+  "name": {
+   "en": "Safe Bet",
+   "es": "Apuesta segura"
+  },
+  "tagline": {
+   "en": "How well do you really know them?",
+   "es": "¿Cuánto les conoces de verdad?"
+  }
+ },
+ {
+  "key": "threerounds",
+  "color": "#0D9488",
+  "emoji": "🎭",
+  "min": 4,
+  "max": 12,
+  "minutes": 30,
+  "new": true,
+  "tags": [
+   "teams",
+   "active"
+  ],
+  "name": {
+   "en": "Three Rounds",
+   "es": "Tres rondas"
+  },
+  "tagline": {
+   "en": "Same cards. Three ways to guess.",
+   "es": "Las mismas cartas. Tres formas de adivinar."
+  }
+ },
+ {
+  "key": "impostor",
+  "color": "#7C3AED",
+  "emoji": "🕵️",
+  "min": 3,
+  "max": 12,
+  "minutes": 15,
+  "new": false,
+  "tags": [
+   "bluff"
+  ],
+  "name": {
+   "en": "Impostor",
+   "es": "El Impostor"
+  },
+  "tagline": {
+   "en": "Blend in… or be caught",
+   "es": "Engaña al grupo sin que te pillen"
+  }
+ },
+ {
+  "key": "pictionary",
+  "color": "#2563EB",
+  "emoji": "🎨",
+  "min": 4,
+  "max": 12,
+  "minutes": 20,
+  "new": false,
+  "tags": [
+   "teams",
+   "active",
+   "creative"
+  ],
+  "name": {
+   "en": "Draw & Guess",
+   "es": "Dibuja y Adivina"
+  },
+  "tagline": {
+   "en": "Draw fast, think faster",
+   "es": "Dibuja fatal. Adivina rápido."
+  }
+ },
+ {
+  "key": "likely",
+  "color": "#D97706",
+  "emoji": "🏆",
+  "min": 3,
+  "max": 12,
+  "minutes": 15,
+  "new": false,
+  "tags": [
+   "chill"
+  ],
+  "name": {
+   "en": "Most Likely To",
+   "es": "El Más Probable"
+  },
+  "tagline": {
+   "en": "Who's most guilty?",
+   "es": "Descubre qué piensa el grupo"
+  }
+ },
+ {
+  "key": "tod",
+  "color": "#DC2626",
+  "emoji": "🔥",
+  "min": 2,
+  "max": 12,
+  "minutes": 20,
+  "new": false,
+  "tags": [
+   "chill",
+   "couples"
+  ],
+  "name": {
+   "en": "Truth or Dare",
+   "es": "Verdad o Reto"
+  },
+  "tagline": {
+   "en": "How brave are you?",
+   "es": "Preguntas incómodas. Retos peores."
+  }
+ },
+ {
+  "key": "neverever",
+  "color": "#059669",
+  "emoji": "🙅",
+  "min": 3,
+  "max": 12,
+  "minutes": 15,
+  "new": false,
+  "tags": [
+   "chill"
+  ],
+  "name": {
+   "en": "Never Have I Ever",
+   "es": "Yo Nunca"
+  },
+  "tagline": {
+   "en": "How innocent are you?",
+   "es": "¿Cuánto te has salvado?"
+  }
+ },
+ {
+  "key": "wyr",
+  "color": "#9333EA",
+  "emoji": "🤔",
+  "min": 2,
+  "max": 12,
+  "minutes": 10,
+  "new": false,
+  "tags": [
+   "chill",
+   "couples"
+  ],
+  "name": {
+   "en": "Would You Rather",
+   "es": "¿Qué prefieres?"
+  },
+  "tagline": {
+   "en": "There's no right answer",
+   "es": "No hay respuesta correcta"
+  }
+ },
+ {
+  "key": "trivia",
+  "color": "#0891B2",
+  "emoji": "🧠",
+  "min": 2,
+  "max": 10,
+  "minutes": 15,
+  "new": false,
+  "tags": [
+   "brainy"
+  ],
+  "name": {
+   "en": "Trivia",
+   "es": "Trivia"
+  },
+  "tagline": {
+   "en": "How much do you know?",
+   "es": "¿Cuánto sabes?"
+  }
+ },
+ {
+  "key": "forbidden",
+  "color": "#E11D48",
+  "emoji": "🤐",
+  "min": 4,
+  "max": 24,
+  "minutes": 20,
+  "new": false,
+  "tags": [
+   "teams",
+   "active"
+  ],
+  "name": {
+   "en": "Forbidden Word",
+   "es": "Palabra Prohibida"
+  },
+  "tagline": {
+   "en": "Words you can't say",
+   "es": "Palabras que no puedes decir"
+  }
+ },
+ {
+  "key": "hotseat",
+  "color": "#F59E0B",
+  "emoji": "🪑",
+  "min": 2,
+  "max": 12,
+  "minutes": 15,
+  "new": false,
+  "tags": [
+   "chill"
+  ],
+  "name": {
+   "en": "Hot Seat",
+   "es": "Silla Caliente"
+  },
+  "tagline": {
+   "en": "Can you take the heat?",
+   "es": "¿Aguantas el calor?"
+  }
+ },
+ {
+  "key": "bomb",
+  "color": "#EF4444",
+  "emoji": "💣",
+  "min": 2,
+  "max": 12,
+  "minutes": 10,
+  "new": false,
+  "tags": [
+   "active"
+  ],
+  "name": {
+   "en": "Pass the Bomb",
+   "es": "Pasa la bomba"
+  },
+  "tagline": {
+   "en": "Don't be holding it when it blows",
+   "es": "Que no te explote en las manos"
+  }
+ },
+ {
+  "key": "twotruths",
+  "color": "#14B8A6",
+  "emoji": "🤥",
+  "min": 3,
+  "max": 12,
+  "minutes": 15,
+  "new": false,
+  "tags": [
+   "bluff",
+   "creative"
+  ],
+  "name": {
+   "en": "Two Truths & a Lie",
+   "es": "Dos Verdades y una Mentira"
+  },
+  "tagline": {
+   "en": "Spot the lie",
+   "es": "Pilla la mentira"
+  }
+ },
+ {
+  "key": "couples",
+  "color": "#EC4899",
+  "emoji": "💕",
+  "min": 2,
+  "max": 2,
+  "minutes": 20,
+  "new": false,
+  "tags": [
+   "couples"
+  ],
+  "name": {
+   "en": "Couples",
+   "es": "En Pareja"
+  },
+  "tagline": {
+   "en": "Just the two of you",
+   "es": "Solo vosotros dos"
+  }
+ },
+ {
+  "key": "whosaidit",
+  "color": "#F97316",
+  "emoji": "🗣️",
+  "min": 3,
+  "max": 12,
+  "minutes": 15,
+  "new": false,
+  "tags": [
+   "creative",
+   "bluff"
+  ],
+  "name": {
+   "en": "Who Said It?",
+   "es": "¿Quién lo dijo?"
+  },
+  "tagline": {
+   "en": "Guess the author",
+   "es": "Adivina el autor"
+  }
+ }
+]

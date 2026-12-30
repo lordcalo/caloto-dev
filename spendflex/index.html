@@ -3,9 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>(function(){var h={"en":"/spendflex/","es":"/spendflex/es/","pt":"/spendflex/pt/","fr":"/spendflex/fr/"},p=[],i,l;try{p.push(localStorage.getItem("lang"))}catch(e){}p=p.concat(navigator.languages||[navigator.language]);for(i=0;i<p.length;i++){l=(p[i]||"").slice(0,2).toLowerCase();if(h[l]){if(l!=="en")location.replace(h[l]+location.search+location.hash);return}}})()</script>
     <title>SpendFlex — Private budget &amp; expense tracker</title>
     <meta name="description" content="A private expense tracker and budget planner for iPhone and Android. No account, no bank connection, no ads. Free to use, or €25 once for Premium." />
     <link rel="canonical" href="https://caloto.dev/spendflex/" />
+    <link rel="alternate" hreflang="en" href="https://caloto.dev/spendflex/" />
+    <link rel="alternate" hreflang="es" href="https://caloto.dev/spendflex/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://caloto.dev/spendflex/pt/" />
+    <link rel="alternate" hreflang="fr" href="https://caloto.dev/spendflex/fr/" />
+    <link rel="alternate" hreflang="x-default" href="https://caloto.dev/spendflex/" />
     <meta name="theme-color" content="#021B17" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta property="og:type" content="website" />
@@ -26,6 +32,7 @@
     <link rel="apple-touch-icon" href="/assets/spendflex/icon-192.png" />
     <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/spendflex/landing.css" />
+    <script src="/lang.js" defer></script>
     <link rel="preload" href="/assets/spendflex/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin />
     <script src="/spendflex/landing.js" defer></script>
   </head>
@@ -40,7 +47,8 @@
           <a href="#price">Price</a>
           <a href="/spendflex/support/">Support</a>
         </nav>
-        <a class="btn btn--small" href="#download">Get the app</a>
+        <details class="lang"><summary aria-label="Language: English">EN</summary><ul><li><a href="/spendflex/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li><li><a href="/spendflex/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/spendflex/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li><li><a href="/spendflex/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li></ul></details>
+      <a class="btn btn--small" href="#download">Get the app</a>
       </header>
 
       <main id="main">
@@ -195,7 +203,7 @@
     </footer>
 
     <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpendFlex","applicationCategory":"FinanceApplication","operatingSystem":"iOS, Android","author":{"@type":"Person","name":"Alfredo Caloto","url":"https://caloto.dev/"},"description":"Private expense tracker and budget planner for iPhone and Android, with no account, no bank connection and no ads.","url":"https://caloto.dev/spendflex/","image":"https://caloto.dev/assets/spendflex/v3/og.jpg","downloadUrl":["https://apps.apple.com/app/id6771418134","https://play.google.com/store/apps/details?id=dev.caloto.spendflex"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"Premium, one-time payment","price":"25.00","priceCurrency":"EUR"}]}
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpendFlex","applicationCategory":"FinanceApplication","operatingSystem":"iOS, Android","author":{"@type":"Person","name":"Alfredo Caloto","url":"https://caloto.dev/"},"description":"A private expense tracker and budget planner for iPhone and Android. No account, no bank connection, no ads. Free to use, or €25 once for Premium.","url":"https://caloto.dev/spendflex/","image":"https://caloto.dev/assets/spendflex/v3/og.jpg","downloadUrl":["https://apps.apple.com/app/id6771418134","https://play.google.com/store/apps/details?id=dev.caloto.spendflex"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"Premium, one-time payment","price":"25.00","priceCurrency":"EUR"}],"inLanguage":"en"}
     </script>
   </body>
 </html>

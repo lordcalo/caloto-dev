@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {{HEAD}}
+    <link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="/partykit/landing.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top wrap">
+      <a class="brand" href="/partykit/" aria-label="PartyKit home"><img src="/assets/partykit/icon-192.png" alt="" width="40" height="40" />PartyKit</a>
+      <nav aria-label="Primary">
+        <a href="#games">Games</a>
+        <a href="#night">Party Night</a>
+        <a href="#premium">Premium</a>
+      </nav>
+      {{LANG}}
+      <a class="btn btn--small" href="#download">Get the app</a>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap">
+        <div class="hero__copy">
+          <h1>Pass the phone. <span>Start the party.</span></h1>
+          <p>18 party games on one phone. No cards, no accounts, no Wi-Fi needed. This one is called Tune In. Go on, have a turn.</p>
+          {{STORES}}
+        </div>
+
+        <div class="tune" id="tune">
+          <p class="tune__clue"><span>Your friend’s clue</span><strong id="clue">Airport sandwich</strong></p>
+          <div class="dial">
+            <svg viewBox="0 0 1000 540" id="dial" role="slider" tabindex="0" aria-label="Tune In dial" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Halfway between Cheap and Expensive">
+              <defs>
+                <linearGradient id="face" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4" /><stop offset=".5" stop-color="#5b4be8" /><stop offset="1" stop-color="#f0479a" /></linearGradient>
+                <clipPath id="half"><path d="M20 500a480 480 0 0 1 960 0z" /></clipPath>
+              </defs>
+              <path d="M20 500a480 480 0 0 1 960 0z" fill="url(#face)" />
+              <g clip-path="url(#half)"><g id="bands"></g></g>
+              <g id="ticks" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"></g>
+              <g id="needle">
+                <path d="M486 500 L496 92 h8 L514 500z" fill="#0f0d17" />
+                <circle cx="500" cy="92" r="60" fill="transparent" id="grab" />
+                <circle cx="500" cy="92" r="27" fill="#fff" stroke="#0f0d17" stroke-width="11" pointer-events="none" />
+              </g>
+              <path d="M350 500a150 150 0 0 1 300 0z" fill="#0f0d17" />
+              <text id="score" x="500" y="482" text-anchor="middle" fill="#fff">?</text>
+            </svg>
+          </div>
+          <div class="tune__poles"><span id="left">Cheap</span><span id="right">Expensive</span></div>
+          <div class="tune__foot">
+            <p id="verdict" aria-live="polite">Drag the needle to where you think the clue sits.</p>
+            <button class="btn" id="reveal" type="button">Reveal the target</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="games wrap" id="games">
+        <h2>What are we playing?</h2>
+        <div class="finder" id="finder" hidden>
+          <div class="count" role="group" aria-label="Number of players">
+            <button type="button" id="less" aria-label="Fewer players">−</button>
+            <output id="count" aria-live="polite">How many?</output>
+            <button type="button" id="more" aria-label="More players">+</button>
+          </div>
+          <div class="chips" role="group" aria-label="Filter by vibe">
+            <button type="button" aria-pressed="true" data-tag="">All</button>
+            <button type="button" aria-pressed="false" data-tag="teams">Teams</button>
+            <button type="button" aria-pressed="false" data-tag="bluff">Bluff</button>
+            <button type="button" aria-pressed="false" data-tag="brainy">Brainy</button>
+            <button type="button" aria-pressed="false" data-tag="active">Active</button>
+            <button type="button" aria-pressed="false" data-tag="creative">Creative</button>
+            <button type="button" aria-pressed="false" data-tag="chill">Chill</button>
+            <button type="button" aria-pressed="false" data-tag="couples">Couples</button>
+          </div>
+          <button class="btn btn--hot" type="button" id="surprise">Surprise me</button>
+        </div>
+        <p class="games__status" id="status" aria-live="polite">All 18 games, each with its rules built in.</p>
+        <ul class="grid" id="grid">
+{{GAMES}}
+        </ul>
+      </section>
+
+      <section class="night wrap" id="night">
+        <div class="night__panel">
+          <div class="night__copy">
+            <h2>One tap plans the whole night.</h2>
+            <p>Tell Party Night who is here and roughly how long you have. It lines up games that fit your group, then moves you from one to the next without typing a name twice.</p>
+            <ol class="lineup" aria-label="An example lineup">
+              <li><span aria-hidden="true">🗣️</span>Who Said It?</li>
+              <li><span aria-hidden="true">🎭</span>Three Rounds</li>
+              <li><span aria-hidden="true">📖</span>Blind Story</li>
+              <li><span aria-hidden="true">🎯</span>Safe Bet</li>
+            </ol>
+          </div>
+          <div class="phone"><img src="/assets/partykit/v2/party.webp" alt="Party Night setup: choose about 10, 20 or 40 minutes and preview the lineup" width="720" height="1565" loading="lazy" /></div>
+        </div>
+      </section>
+
+      <section class="host wrap">
+        <h2>The phone runs the game. You run your mouth.</h2>
+        <div class="host__row">
+          <figure class="host__item" style="--c:#475569">
+            <div class="phone"><img src="/assets/partykit/v2/mafia-role.webp" alt="Mafia role card telling Lucas he is the Mafia" width="720" height="1565" loading="lazy" /></div>
+            <figcaption><strong>Secrets stay secret</strong>Words, roles and votes hide behind a pass screen until the right person is holding the phone.</figcaption>
+          </figure>
+          <figure class="host__item" style="--c:#e11d48">
+            <div class="phone"><img src="/assets/partykit/v2/forbidden.webp" alt="Forbidden Word: describe London without saying Thames, Big Ben, England, tube or queen" width="720" height="1565" loading="lazy" /></div>
+            <figcaption><strong>It keeps time and score</strong>Timers, turns, teams and points are handled, and timers pause if you leave the app.</figcaption>
+          </figure>
+          <figure class="host__item" style="--c:#7c3aed">
+            <div class="phone"><img src="/assets/partykit/v2/stats.webp" alt="Hall of Fame podium with Emma first on 15 wins" width="720" height="1565" loading="lazy" /></div>
+            <figcaption><strong>It never forgets who won</strong>A Hall of Fame, a podium and more than 30 achievements for your group to argue about.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="premium wrap" id="premium">
+        <h2>Free gets the party started.</h2>
+        <div class="plans">
+          <div>
+            <h3>Free</h3>
+            <ul><li>All 18 games</li><li>Party Night and Hall of Fame</li><li>English and Spanish</li><li>Shows ads</li></ul>
+          </div>
+          <div class="plans__hot">
+            <h3>Premium</h3>
+            <ul><li>Extra packs and categories</li><li>Your own custom content</li><li>No ads</li><li>Monthly, yearly or lifetime</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta wrap" id="download">
+        <img src="/assets/partykit/icon-192.png" alt="" width="112" height="112" loading="lazy" />
+        <h2>Be the friend who brings the games.</h2>
+        {{STORES}}
+        <p>Free on iPhone and Android. Rated 17+ on the App Store.</p>
+      </section>
+    </main>
+
+    <footer class="foot wrap">
+      <nav aria-label="Footer">
+        <a href="/partykit/support/">Support</a>
+        <a href="/partykit/terms/">Terms</a>
+        <a href="/partykit/privacy/">Privacy</a>
+        <a href="mailto:contact@caloto.dev">contact@caloto.dev</a>
+        <a href="/">More from caloto.dev</a>
+      </nav>
+      <p>© 2026 caloto.dev. PartyKit is made by Alfredo Caloto in Asturias, Spain.</p>
+    </footer>
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"PartyKit: Party Games","applicationCategory":"GameApplication","operatingSystem":"iOS, Android","author":{"@type":"Person","name":"Alfredo Caloto","url":"https://caloto.dev/"},"description":"18 pass-and-play party games on one phone: Impostor, Mafia, Tune In, Trivia and more. Works offline, in English and Spanish, with no accounts.","url":"https://caloto.dev/partykit/","image":"https://caloto.dev/assets/partykit/v2/og.jpg","downloadUrl":["https://apps.apple.com/app/id6769780008","https://play.google.com/store/apps/details?id=dev.caloto.partykit"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+    </script>
+  </body>
+</html>
