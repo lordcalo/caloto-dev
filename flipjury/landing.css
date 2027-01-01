@@ -131,9 +131,7 @@ h1 { font-size: clamp(2.7rem, 5.7vw, 6rem); line-height: .9; }
 .plan { padding: 2rem clamp(1.2rem, 2.2vw, 2rem) 2.4rem; background: var(--sage); }
 .plan--one { background: var(--pink); }
 .plan--two { background: var(--orange); }
-.plan h3 { font-size: 1.15rem; }
-.sum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .7rem; font-weight: 700; margin: .4rem 0 .3rem; }
-.sum strong { font: 900 clamp(2.6rem, 5vw, 4.4rem)/1 var(--show); font-stretch: 90%; }
+.plan h3 { font: 900 clamp(1.7rem, 2.7vw, 2.6rem)/1 var(--show); font-stretch: 90%; margin-bottom: .8rem; }
 .plan ul { margin-top: 1.4rem; }
 .plan li { padding: .6rem 0; border-top: 1.5px solid rgb(20 19 15 / .35); }
 .small { font-size: 1rem; }
