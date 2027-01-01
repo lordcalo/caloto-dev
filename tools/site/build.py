@@ -55,6 +55,7 @@ def localize_links(s, page, lang):
             if u == r and lang in LANGS[p]: return f'href="{url(p, lang)}"'
         return f'href="{u}{lang}/"' if u in ('/spendflex/privacy/', '/spendflex/support/') or lang == 'es' and u in ('/flipjury/privacy/', '/flipjury/support/', '/flipjury/credits/') else m[0]
     s = re.sub(r'href="(/[^"#]*)"', link, s)
+    if lang == 'es': s = s.replace('/assets/brand/alfredo-caloto-cv.pdf', '/assets/brand/alfredo-caloto-cv-es.pdf')
     def img(m):
         v = f'{m[1]}{lang}/{m[2]}'
         return v if os.path.exists(W + v) else m[0]

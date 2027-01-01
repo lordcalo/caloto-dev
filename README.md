@@ -27,6 +27,11 @@ La principal, PartyKit, SpendFlex y Flipjury se generan en todos sus idiomas. No
 nombra. Solo la direccion en ingles elige idioma: primero lo que haya elegido la persona, despues su navegador.
 Cuando Flipjury este en Google Play: anade `flipjury` a `PLAY_STORE` en `build.py` y cambia `join/index.html`.
 
+## Editar el CV
+
+El texto de los dos CV (ingles y espanol) esta en `tools/cv/build.py`. Cambialo ahi y ejecuta `python3 tools/cv/build.py`
+(usa Google Chrome) para rehacer los PDF de `assets/brand/`.
+
 ## Publicar
 
 Cada push a `main` se publica solo: Cloudflare Pages esta conectado a este repositorio. No hace falta `wrangler pages deploy`.
